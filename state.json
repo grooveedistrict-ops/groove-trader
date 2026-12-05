@@ -3,7 +3,7 @@
  "start_date": "2026-10-07",
  "start_value_usd": 100,
  "target_usd": 500000,
- "cash_usd": 335.1402,
+ "cash_usd": 344.3472,
  "open_bets": [
   {
    "id": "B077",
@@ -333,36 +333,6 @@
    "tb1_dog_25_40": true
   },
   {
-   "id": "B769",
-   "sport": "UFC",
-   "league": "ufc",
-   "event": "Robert Bryczek @ Anvarbek Daniyalbekov",
-   "kickoff": "2026-12-05 19:00",
-   "selection": "Robert Bryczek",
-   "odds": 2.95,
-   "book": "Action Network real book id68",
-   "p": 0.3779,
-   "implied_pct": 33.9,
-   "edge_pct": 11.47,
-   "stake": 2.5,
-   "status": "open",
-   "opened_at": "2026-12-02 18:50 (Tbilisi)",
-   "odds_time": "2026-12-02 18:50 (Tbilisi)",
-   "model_inputs": {
-    "models": {
-     "DRatings": 0.426
-    },
-    "mkt": 0.3297,
-    "nbooks": 4,
-    "blend_p": 0.3779,
-    "elo_only": false
-   },
-   "odds_source_url": "https://api.actionnetwork.com/web/v2/scoreboard/ufc (scan/2026-12-02_1844 id=116005)",
-   "reasoning": "scan PASS EV=11.47% models=['DRatings']; scan stake $5.0 (raw 5.91; A4/LEDGER applied in scan.py); LEARNING MODE (bank $401.69 ≤ -10% vs $500): half stake → $2.5; NEWS clear → TITAN APPROVED at $2.5",
-   "scan_id": "116005",
-   "learning_mode": true
-  },
-  {
    "id": "B774",
    "sport": "Polymarket",
    "league": "soc_eng.4",
@@ -519,79 +489,6 @@
    "scan_id": "297200",
    "learning_mode": true,
    "elo_only": true
-  },
-  {
-   "id": "B781",
-   "sport": "UFC",
-   "league": "ufc",
-   "event": "Jun Yong Park @ Marco Tulio",
-   "kickoff": "2026-12-05 19:20",
-   "selection": "Jun Yong Park",
-   "odds": 2.54,
-   "book": "Action Network real book id68",
-   "p": 0.425,
-   "implied_pct": 39.4,
-   "edge_pct": 7.94,
-   "stake": 2.5,
-   "status": "open",
-   "opened_at": "2026-12-03 18:45 (Tbilisi)",
-   "odds_time": "2026-12-03 18:45 (Tbilisi)",
-   "model_inputs": {
-    "models": {
-     "DRatings": 0.464
-    },
-    "mkt": 0.386,
-    "nbooks": 4,
-    "blend_p": 0.425,
-    "elo_only": false
-   },
-   "odds_source_url": "https://api.actionnetwork.com/web/v2/scoreboard/ufc (scan/2026-12-03_1838 id=115713)",
-   "reasoning": "scan PASS EV=7.94% models=['DRatings']; scan stake $5.0 (raw 5.17; A4/LEDGER applied in scan.py); LEARNING MODE (bank $400.15 ≤ -10% vs $500): half stake → $2.5; NEWS clear → TITAN APPROVED at $2.5",
-   "scan_id": "115713",
-   "learning_mode": true
-  },
-  {
-   "id": "B782",
-   "sport": "Polymarket",
-   "league": "soc_fra.2",
-   "event": "Red Star FC 93 @ Dunkerque",
-   "kickoff": "2026-12-05 17:00",
-   "selection": "Dunkerque",
-   "odds": 2.857,
-   "book": "Polymarket ask",
-   "p": 0.3761,
-   "implied_pct": 35.0,
-   "edge_pct": 7.46,
-   "stake": 1.0,
-   "status": "open",
-   "opened_at": "2026-12-03 18:45 (Tbilisi)",
-   "odds_time": "2026-12-03 18:45 (Tbilisi)",
-   "model_inputs": {
-    "models": {
-     "EloFD": 0.4137
-    },
-    "mkt": 0.3384,
-    "nbooks": 1,
-    "blend_p": 0.3761,
-    "elo_only": true
-   },
-   "odds_source_url": "https://gamma-api.polymarket.com/markets?slug=fr2-usd-rst-2026-12-05-usd",
-   "reasoning": "scan PASS EV=7.46% models=['EloFD']; scan stake $2.01 (raw 2.01; A4/LEDGER applied in scan.py); LEARNING MODE (bank $400.15 ≤ -10% vs $500): half stake → $1.0; NEWS clear → TITAN APPROVED at $1.0",
-   "scan_id": "pm:fr2-usd-rst-2026-12-05-usd",
-   "learning_mode": true,
-   "polymarket_slug": "fr2-usd-rst-2026-12-05-usd",
-   "outcome_price": 0.35,
-   "match_check": {
-    "status": "ok",
-    "issues": [],
-    "pm_title": "USL Dunkerque vs. Red Star FC",
-    "pm_league": "FRA2",
-    "pm_kickoff_utc": "2026-12-05T13:00Z",
-    "checked": "2026-12-03 18:45 (Tbilisi)",
-    "rule": "L007"
-   },
-   "elo_only": true,
-   "tb1_dog_25_40": true
   },
   {
    "id": "B783",
@@ -38851,6 +38748,147 @@
    "closing_book": "DraftKings (ESPN pickcenter) {'home': '+165', 'away': '+145', 'draw': '+260'}",
    "closing_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885030",
    "closing_note": "DraftKings close via ESPN pickcenter {'home': '+165', 'away': '+145', 'draw': '+260'}; no-vig fair 2.8177; recorded MID 2026-12-05 18:40 (Tbilisi)"
+  },
+  {
+   "id": "B769",
+   "sport": "UFC",
+   "league": "ufc",
+   "event": "Robert Bryczek @ Anvarbek Daniyalbekov",
+   "kickoff": "2026-12-05 19:00",
+   "selection": "Robert Bryczek",
+   "odds": 2.95,
+   "book": "Action Network real book id68",
+   "p": 0.3779,
+   "implied_pct": 33.9,
+   "edge_pct": 11.47,
+   "stake": 2.5,
+   "status": "settled",
+   "opened_at": "2026-12-02 18:50 (Tbilisi)",
+   "odds_time": "2026-12-02 18:50 (Tbilisi)",
+   "model_inputs": {
+    "models": {
+     "DRatings": 0.426
+    },
+    "mkt": 0.3297,
+    "nbooks": 4,
+    "blend_p": 0.3779,
+    "elo_only": false
+   },
+   "odds_source_url": "https://api.actionnetwork.com/web/v2/scoreboard/ufc (scan/2026-12-02_1844 id=116005)",
+   "reasoning": "scan PASS EV=11.47% models=['DRatings']; scan stake $5.0 (raw 5.91; A4/LEDGER applied in scan.py); LEARNING MODE (bank $401.69 ≤ -10% vs $500): half stake → $2.5; NEWS clear → TITAN APPROVED at $2.5",
+   "scan_id": "116005",
+   "learning_mode": true,
+   "result": "lost",
+   "pl_usd": -2.5,
+   "settled_at": "2026-12-05 19:46 (Tbilisi)",
+   "final_score": "Anvarbek Daniyalbekov def. Robert Bryczek (FINAL)",
+   "score": "Anvarbek Daniyalbekov def. Robert Bryczek (FINAL)",
+   "result_source": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261205",
+   "settle_source": "ESPN UFC event 600062700 bout 401937586 STATUS_FINAL, Anvarbek Daniyalbekov winner",
+   "closing_odds": null,
+   "closing_note": "no real close recorded (UFC; ESPN pickcenter n/a)",
+   "postmortem": {
+    "time": "2026-12-05 19:46 (Tbilisi)",
+    "cause": "variance (no close)",
+    "clv_sign": null,
+    "note": "No real close recorded; final Anvarbek Daniyalbekov def. Robert Bryczek (FINAL).",
+    "lesson": null
+   }
+  },
+  {
+   "id": "B781",
+   "sport": "UFC",
+   "league": "ufc",
+   "event": "Jun Yong Park @ Marco Tulio",
+   "kickoff": "2026-12-05 19:20",
+   "selection": "Jun Yong Park",
+   "odds": 2.54,
+   "book": "Action Network real book id68",
+   "p": 0.425,
+   "implied_pct": 39.4,
+   "edge_pct": 7.94,
+   "stake": 2.5,
+   "status": "settled",
+   "opened_at": "2026-12-03 18:45 (Tbilisi)",
+   "odds_time": "2026-12-03 18:45 (Tbilisi)",
+   "model_inputs": {
+    "models": {
+     "DRatings": 0.464
+    },
+    "mkt": 0.386,
+    "nbooks": 4,
+    "blend_p": 0.425,
+    "elo_only": false
+   },
+   "odds_source_url": "https://api.actionnetwork.com/web/v2/scoreboard/ufc (scan/2026-12-03_1838 id=115713)",
+   "reasoning": "scan PASS EV=7.94% models=['DRatings']; scan stake $5.0 (raw 5.17; A4/LEDGER applied in scan.py); LEARNING MODE (bank $400.15 ≤ -10% vs $500): half stake → $2.5; NEWS clear → TITAN APPROVED at $2.5",
+   "scan_id": "115713",
+   "learning_mode": true,
+   "result": "won",
+   "pl_usd": 3.85,
+   "settled_at": "2026-12-05 19:46 (Tbilisi)",
+   "final_score": "JunYong Park def. Marco Tulio (FINAL)",
+   "score": "JunYong Park def. Marco Tulio (FINAL)",
+   "result_source": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261205",
+   "settle_source": "ESPN UFC event 600062700 bout 401933603 STATUS_FINAL, JunYong Park winner",
+   "closing_odds": null,
+   "closing_note": "no real close recorded (UFC; ESPN pickcenter n/a)"
+  },
+  {
+   "id": "B782",
+   "sport": "Polymarket",
+   "league": "soc_fra.2",
+   "event": "Red Star FC 93 @ Dunkerque",
+   "kickoff": "2026-12-05 17:00",
+   "selection": "Dunkerque",
+   "odds": 2.857,
+   "book": "Polymarket ask",
+   "p": 0.3761,
+   "implied_pct": 35.0,
+   "edge_pct": 7.46,
+   "stake": 1.0,
+   "status": "settled",
+   "opened_at": "2026-12-03 18:45 (Tbilisi)",
+   "odds_time": "2026-12-03 18:45 (Tbilisi)",
+   "model_inputs": {
+    "models": {
+     "EloFD": 0.4137
+    },
+    "mkt": 0.3384,
+    "nbooks": 1,
+    "blend_p": 0.3761,
+    "elo_only": true
+   },
+   "odds_source_url": "https://gamma-api.polymarket.com/markets?slug=fr2-usd-rst-2026-12-05-usd",
+   "reasoning": "scan PASS EV=7.46% models=['EloFD']; scan stake $2.01 (raw 2.01; A4/LEDGER applied in scan.py); LEARNING MODE (bank $400.15 ≤ -10% vs $500): half stake → $1.0; NEWS clear → TITAN APPROVED at $1.0",
+   "scan_id": "pm:fr2-usd-rst-2026-12-05-usd",
+   "learning_mode": true,
+   "polymarket_slug": "fr2-usd-rst-2026-12-05-usd",
+   "outcome_price": 0.35,
+   "match_check": {
+    "status": "ok",
+    "issues": [],
+    "pm_title": "USL Dunkerque vs. Red Star FC",
+    "pm_league": "FRA2",
+    "pm_kickoff_utc": "2026-12-05T13:00Z",
+    "checked": "2026-12-03 18:45 (Tbilisi)",
+    "rule": "L007"
+   },
+   "elo_only": true,
+   "tb1_dog_25_40": true,
+   "result": "won",
+   "pl_usd": 1.86,
+   "settled_at": "2026-12-05 19:46 (Tbilisi)",
+   "final_score": "Dunkerque 3, Red Star FC 93 2 (FT)",
+   "score": "Dunkerque 3, Red Star FC 93 2 (FT)",
+   "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/summary?event=401876678",
+   "settle_source": "ESPN fra.2 event 401876678 STATUS_FULL_TIME, Dunkerque winner; Polymarket Dunkerque Yes trading 0.9995 (UMA resolution pending)",
+   "closing_odds": 2.55,
+   "closing_fair_odds": 2.7199,
+   "clv_pct": 5.04,
+   "closing_book": "DraftKings (ESPN pickcenter) {'home': '+155', 'away': '+160', 'draw': '+245'}",
+   "closing_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/summary?event=401876678",
+   "closing_note": "DraftKings close via ESPN pickcenter {'home': '+155', 'away': '+160', 'draw': '+245'}; no-vig fair 2.7199; recorded HOURLY 2026-12-05 19:46 (Tbilisi); Polymarket price vs book no-vig close of the same team-win outcome"
   }
  ],
  "positions": [
@@ -196452,7 +196490,7 @@
   }
  ],
  "last_prices": {
-  "BTC": 43133,
+  "BTC": 42513,
   "NEAR": 5.11,
   "AVAX": 10.17,
   "SPY": 728.08,
@@ -196510,8 +196548,8 @@
   "AAVE": 155.68,
   "MNT": 0.527943,
   "XLF": 57.41,
-  "BTC_MA20": 58759.28,
-  "BTC_MA50": 69854.92,
+  "BTC_MA20": 58731.75,
+  "BTC_MA50": 69843.91,
   "_meta": {
    "BTC_MA20": 83841.32,
    "BTC_MA50": 81178.76,
@@ -196530,20 +196568,20 @@
  },
  "plan": "PM გეგმა (2026-10-16 00:07 (Tbilisi)): ღია ფსონები 73; ქეში $231.17. ევროპის 23:00 მატჩები (B037, B061, B081, B111) — სეტლი შემდეგ refresh-ზე რეალური FT-ით. ღია ფსონების 35% ქეპი თითქმის სავსეა → ახალი ფსონები მხოლოდ სეტლის შემდეგ. ტოკენები/ალტები მხოლოდ BTC>MA20. Fed/CPI რისკი — B066 მონიტორინგი.",
  "overall_report": {
-  "time": "2026-12-05 18:46 (Tbilisi)",
-  "total_value": 396.56,
+  "time": "2026-12-05 19:46 (Tbilisi)",
+  "total_value": 399.77,
   "deposits_usd": 500,
-  "vs_deposits_usd": -103.44,
-  "vs_deposits_pct": -20.69,
-  "btc_bench": 261.75,
-  "vs_btc_usd": 134.81,
+  "vs_deposits_usd": -100.23,
+  "vs_deposits_pct": -20.05,
+  "btc_bench": 257.99,
+  "vs_btc_usd": 141.78,
   "bets": {
-   "n": 766,
-   "wins": 286,
-   "losses": 480,
-   "open": 18,
-   "pl_usd": -97.2,
-   "roi_pct": -6.6
+   "n": 769,
+   "wins": 288,
+   "losses": 481,
+   "open": 15,
+   "pl_usd": -93.99,
+   "roi_pct": -6.3
   },
   "by_sport": {
    "NHL": {
@@ -196589,11 +196627,11 @@
     "roi_pct": -39.1
    },
    "Polymarket": {
-    "n": 300,
-    "wins": 103,
+    "n": 301,
+    "wins": 104,
     "losses": 197,
-    "pl_usd": -35.13,
-    "roi_pct": -6.8
+    "pl_usd": -33.27,
+    "roi_pct": -6.4
    },
    "NFL": {
     "n": 29,
@@ -196610,11 +196648,11 @@
     "roi_pct": 31.6
    },
    "UFC": {
-    "n": 13,
-    "wins": 5,
-    "losses": 8,
-    "pl_usd": -11.52,
-    "roi_pct": -24.9
+    "n": 15,
+    "wins": 6,
+    "losses": 9,
+    "pl_usd": -10.17,
+    "roi_pct": -19.8
    },
    "NCAAB": {
     "n": 68,
@@ -196638,9 +196676,9 @@
    "realized_usd": -2.26,
    "total_pl_usd": -0.93
   },
-  "cash_usd": 335.1402,
+  "cash_usd": 344.3472,
   "scanned": 61480,
-  "open_bets_usd": 30.1,
+  "open_bets_usd": 24.1,
   "desk_stats": {
    "FOOTBALL": {
     "n": 201,
@@ -196671,11 +196709,11 @@
     "roi_pct": -100.0
    },
    "MMA/UFC": {
-    "n": 13,
-    "wins": 5,
-    "losses": 8,
-    "pl_usd": -11.52,
-    "roi_pct": -24.9
+    "n": 15,
+    "wins": 6,
+    "losses": 9,
+    "pl_usd": -10.17,
+    "roi_pct": -19.8
    },
    "ESPORTS": {
     "n": 0,
@@ -196685,11 +196723,11 @@
     "roi_pct": null
    },
    "POLYMARKET": {
-    "n": 300,
-    "wins": 103,
+    "n": 301,
+    "wins": 104,
     "losses": 197,
-    "pl_usd": -35.13,
-    "roi_pct": -6.8
+    "pl_usd": -33.27,
+    "roi_pct": -6.4
    },
    "CRYPTO MAJORS": {
     "n": 5,
@@ -196728,7 +196766,7 @@
    "nba_shadow_pl": 22.82
   }
  },
- "last_refresh": "2026-12-05 18:46 (Tbilisi)",
+ "last_refresh": "2026-12-05 19:46 (Tbilisi)",
  "deposits": [
   {
    "date": "2026-10-14 22:30",
@@ -197981,7 +198019,7 @@
   ]
  },
  "timing": {
-  "updated": "2026-12-05 18:46 (Tbilisi)",
+  "updated": "2026-12-05 19:46 (Tbilisi)",
   "note": "early=taken price beat close (CLV>0). lean needs n>=10. Missing open/close = not recorded, never estimated.",
   "by_sport": {
    "NHL": {
@@ -198039,12 +198077,12 @@
     "lean": "early"
    },
    "Polymarket": {
-    "n": 288,
-    "early_better": 171,
+    "n": 289,
+    "early_better": 172,
     "late_better": 114,
     "equal": 3,
-    "avg_clv_pct": 3.38,
-    "no_close": 20,
+    "avg_clv_pct": 3.41,
+    "no_close": 19,
     "lean": "early"
    },
    "NFL": {
@@ -207204,6 +207242,40 @@
     "better": "late"
    },
    {
+    "id": "B769",
+    "sport": "UFC",
+    "event": "Robert Bryczek @ Anvarbek Daniyalbekov",
+    "open": null,
+    "taken": 2.95,
+    "taken_time": "2026-12-02 18:50 (Tbilisi)",
+    "close": null,
+    "close_source": null,
+    "better": null
+   },
+   {
+    "id": "B781",
+    "sport": "UFC",
+    "event": "Jun Yong Park @ Marco Tulio",
+    "open": null,
+    "taken": 2.54,
+    "taken_time": "2026-12-03 18:45 (Tbilisi)",
+    "close": null,
+    "close_source": null,
+    "better": null
+   },
+   {
+    "id": "B782",
+    "sport": "Polymarket",
+    "event": "Red Star FC 93 @ Dunkerque",
+    "open": null,
+    "taken": 2.857,
+    "taken_time": "2026-12-03 18:45 (Tbilisi)",
+    "close": 2.55,
+    "close_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/summary?event=401876678",
+    "clv_pct": 12.04,
+    "better": "early"
+   },
+   {
     "id": "B077",
     "sport": "Polymarket",
     "event": "Will Marine Le Pen win the 2027 French presidential election?",
@@ -207314,17 +207386,6 @@
     "better": null
    },
    {
-    "id": "B769",
-    "sport": "UFC",
-    "event": "Robert Bryczek @ Anvarbek Daniyalbekov",
-    "open": null,
-    "taken": 2.95,
-    "taken_time": "2026-12-02 18:50 (Tbilisi)",
-    "close": null,
-    "close_source": null,
-    "better": null
-   },
-   {
     "id": "B774",
     "sport": "Polymarket",
     "event": "Salford City @ Tranmere Rovers",
@@ -207369,28 +207430,6 @@
     "better": null
    },
    {
-    "id": "B781",
-    "sport": "UFC",
-    "event": "Jun Yong Park @ Marco Tulio",
-    "open": null,
-    "taken": 2.54,
-    "taken_time": "2026-12-03 18:45 (Tbilisi)",
-    "close": null,
-    "close_source": null,
-    "better": null
-   },
-   {
-    "id": "B782",
-    "sport": "Polymarket",
-    "event": "Red Star FC 93 @ Dunkerque",
-    "open": null,
-    "taken": 2.857,
-    "taken_time": "2026-12-03 18:45 (Tbilisi)",
-    "close": null,
-    "close_source": null,
-    "better": null
-   },
-   {
     "id": "B783",
     "sport": "Polymarket",
     "event": "Sandefjord @ Hamarkameratene",
@@ -207414,8 +207453,8 @@
    "mean_clv_pct": -5.26
   },
   "Polymarket": {
-   "n": 288,
-   "mean_clv_pct": -2.43
+   "n": 289,
+   "mean_clv_pct": -2.41
   },
   "NCAAF": {
    "n": 81,
