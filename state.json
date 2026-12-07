@@ -3,7 +3,7 @@
  "start_date": "2026-10-07",
  "start_value_usd": 100,
  "target_usd": 500000,
- "cash_usd": 344.3472,
+ "cash_usd": 351.5222,
  "open_bets": [
   {
    "id": "B077",
@@ -107,37 +107,6 @@
    "scan_id": "espn401878541"
   },
   {
-   "id": "B756",
-   "sport": "Football",
-   "league": "soc_ita.2",
-   "event": "Palermo @ Hellas Verona",
-   "kickoff": "2026-12-06 20:15",
-   "selection": "Palermo",
-   "odds": 2.85,
-   "book": "DraftKings via ESPN (ESPN-DK)",
-   "p": 0.3764,
-   "implied_pct": 35.1,
-   "edge_pct": 7.27,
-   "stake": 1.0,
-   "status": "open",
-   "opened_at": "2026-11-30 18:46 (Tbilisi)",
-   "odds_time": "2026-11-30 18:46 (Tbilisi)",
-   "model_inputs": {
-    "models": {
-     "EloFD": 0.4282
-    },
-    "mkt": 0.3246,
-    "nbooks": 1,
-    "blend_p": 0.3764,
-    "elo_only": true
-   },
-   "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/summary?event=401899516",
-   "reasoning": "scan PASS EV=7.27% models=['EloFD']; scan stake $1.97 (raw 1.97; A4/LEDGER applied in scan.py); LEARNING MODE (bank $400.82 ≤ -10% vs $500): half stake → $1.0; NEWS clear → TITAN APPROVED at $1.0",
-   "scan_id": "espn401899516",
-   "learning_mode": true,
-   "elo_only": true
-  },
-  {
    "id": "B759",
    "sport": "Football",
    "league": "champions",
@@ -198,37 +167,6 @@
    "learning_mode": true
   },
   {
-   "id": "B762",
-   "sport": "NFL",
-   "league": "nfl",
-   "event": "Philadelphia Eagles @ Arizona Cardinals",
-   "kickoff": "2026-12-07 01:05",
-   "selection": "Arizona Cardinals",
-   "odds": 2.87,
-   "book": "Action Network real book id68",
-   "p": 0.3854,
-   "implied_pct": 34.8,
-   "edge_pct": 10.62,
-   "stake": 2.5,
-   "status": "open",
-   "opened_at": "2026-12-01 18:47 (Tbilisi)",
-   "odds_time": "2026-12-01 18:47 (Tbilisi)",
-   "model_inputs": {
-    "models": {
-     "ESPN": 0.366,
-     "DRatings": 0.503
-    },
-    "mkt": 0.3364,
-    "nbooks": 5,
-    "blend_p": 0.3854,
-    "elo_only": false
-   },
-   "odds_source_url": "https://api.actionnetwork.com/web/v2/scoreboard/nfl (scan/2026-12-01_1839 id=291017)",
-   "reasoning": "scan PASS EV=10.62% models=['ESPN', 'DRatings']; scan stake $5.0 (raw 5.68; A4/LEDGER applied in scan.py); LEARNING MODE (bank $400.44 ≤ -10% vs $500): half stake → $2.5; NEWS clear → TITAN APPROVED at $2.5",
-   "scan_id": "291017",
-   "learning_mode": true
-  },
-  {
    "id": "B764",
    "sport": "Football",
    "league": "seriea",
@@ -260,91 +198,6 @@
    "elo_only": true
   },
   {
-   "id": "B767",
-   "sport": "Polymarket",
-   "league": "soc_por.1",
-   "event": "Gil Vicente @ Estrela",
-   "kickoff": "2026-12-06 19:30",
-   "selection": "Gil Vicente",
-   "odds": 2.703,
-   "book": "Polymarket ask",
-   "p": 0.3908,
-   "implied_pct": 37.0,
-   "edge_pct": 5.62,
-   "stake": 1.66,
-   "status": "open",
-   "opened_at": "2026-12-01 18:47 (Tbilisi)",
-   "odds_time": "2026-12-01 18:47 (Tbilisi)",
-   "model_inputs": {
-    "models": {
-     "EloFD": 0.441,
-     "DRatings": 0.411
-    },
-    "mkt": 0.3556,
-    "nbooks": 1,
-    "blend_p": 0.3908,
-    "elo_only": false
-   },
-   "odds_source_url": "https://gamma-api.polymarket.com/markets?slug=por-ama-gil-2026-12-06-gil",
-   "reasoning": "scan PASS EV=5.62% models=['EloFD', 'DRatings']; scan stake $3.31 (raw 3.31; A4/LEDGER applied in scan.py); LEARNING MODE (bank $400.44 ≤ -10% vs $500): half stake → $1.66; NEWS clear → TITAN APPROVED at $1.66",
-   "scan_id": "pm:por-ama-gil-2026-12-06-gil",
-   "learning_mode": true,
-   "polymarket_slug": "por-ama-gil-2026-12-06-gil",
-   "outcome_price": 0.37,
-   "match_check": {
-    "status": "ok",
-    "issues": [],
-    "pm_title": "CF Estrela da Amadora vs. Gil Vicente FC",
-    "pm_league": "POR1",
-    "pm_kickoff_utc": "2026-12-06T15:30Z",
-    "checked": "2026-12-01 18:47 (Tbilisi)",
-    "rule": "L007"
-   },
-   "tb1_dog_25_40": true
-  },
-  {
-   "id": "B777",
-   "sport": "Polymarket",
-   "league": "epl",
-   "event": "Fulham @ Everton",
-   "kickoff": "2026-12-06 18:00",
-   "selection": "Everton",
-   "odds": 2.439,
-   "book": "Polymarket ask",
-   "p": 0.4509,
-   "implied_pct": 41.0,
-   "edge_pct": 9.98,
-   "stake": 2.5,
-   "status": "open",
-   "opened_at": "2026-12-03 18:45 (Tbilisi)",
-   "odds_time": "2026-12-03 18:45 (Tbilisi)",
-   "model_inputs": {
-    "models": {
-     "EloFD": 0.4587,
-     "DRatings": 0.537
-    },
-    "mkt": 0.404,
-    "nbooks": 4,
-    "blend_p": 0.4509,
-    "elo_only": false
-   },
-   "odds_source_url": "https://gamma-api.polymarket.com/markets?slug=epl-eve-ful-2026-12-06-eve",
-   "reasoning": "scan PASS EV=9.98% models=['EloFD', 'DRatings']; scan stake $5.0 (raw 6.94; A4/LEDGER applied in scan.py); LEARNING MODE (bank $400.15 ≤ -10% vs $500): half stake → $2.5; NEWS clear → TITAN APPROVED at $2.5",
-   "scan_id": "pm:epl-eve-ful-2026-12-06-eve",
-   "learning_mode": true,
-   "polymarket_slug": "epl-eve-ful-2026-12-06-eve",
-   "outcome_price": 0.41,
-   "match_check": {
-    "status": "ok",
-    "issues": [],
-    "pm_title": "Everton FC vs. Fulham FC",
-    "pm_league": "ENG1",
-    "pm_kickoff_utc": "2026-12-06T14:00:00.000Z",
-    "checked": "2026-12-03 18:45 (Tbilisi)",
-    "rule": "L007"
-   }
-  },
-  {
    "id": "B779",
    "sport": "Football",
    "league": "seriea",
@@ -374,48 +227,6 @@
    "scan_id": "297200",
    "learning_mode": true,
    "elo_only": true
-  },
-  {
-   "id": "B783",
-   "sport": "Polymarket",
-   "league": "soc_nor.1",
-   "event": "Sandefjord @ Hamarkameratene",
-   "kickoff": "2026-12-06 22:15",
-   "selection": "Sandefjord",
-   "odds": 2.778,
-   "book": "Polymarket ask",
-   "p": 0.3859,
-   "implied_pct": 36.0,
-   "edge_pct": 7.19,
-   "stake": 2.03,
-   "status": "open",
-   "opened_at": "2026-12-03 18:45 (Tbilisi)",
-   "odds_time": "2026-12-03 18:45 (Tbilisi)",
-   "model_inputs": {
-    "models": {
-     "DRatings": 0.435
-    },
-    "mkt": 0.3369,
-    "nbooks": 1,
-    "blend_p": 0.3859,
-    "elo_only": false
-   },
-   "odds_source_url": "https://gamma-api.polymarket.com/markets?slug=nor-ham-san-2026-12-06-san",
-   "reasoning": "scan PASS EV=7.19% models=['DRatings']; scan stake $4.06 (raw 4.06; A4/LEDGER applied in scan.py); LEARNING MODE (bank $400.15 ≤ -10% vs $500): half stake → $2.03; NEWS clear → TITAN APPROVED at $2.03",
-   "scan_id": "pm:nor-ham-san-2026-12-06-san",
-   "learning_mode": true,
-   "polymarket_slug": "nor-ham-san-2026-12-06-san",
-   "outcome_price": 0.36,
-   "match_check": {
-    "status": "ok",
-    "issues": [],
-    "pm_title": "Hamarkameratene vs. Sandefjord Fotball",
-    "pm_league": "NOR1",
-    "pm_kickoff_utc": "2026-12-06T18:15Z",
-    "checked": "2026-12-03 18:45 (Tbilisi)",
-    "rule": "L007"
-   },
-   "tb1_dog_25_40": true
   }
  ],
  "settled_bets": [
@@ -38945,6 +38756,288 @@
     "note": "No real close recorded; final Elves Brener def. Mateusz Rębecki (FINAL).",
     "lesson": null
    }
+  },
+  {
+   "id": "B756",
+   "sport": "Football",
+   "league": "soc_ita.2",
+   "event": "Palermo @ Hellas Verona",
+   "kickoff": "2026-12-06 20:15",
+   "selection": "Palermo",
+   "odds": 2.85,
+   "book": "DraftKings via ESPN (ESPN-DK)",
+   "p": 0.3764,
+   "implied_pct": 35.1,
+   "edge_pct": 7.27,
+   "stake": 1.0,
+   "status": "settled",
+   "opened_at": "2026-11-30 18:46 (Tbilisi)",
+   "odds_time": "2026-11-30 18:46 (Tbilisi)",
+   "model_inputs": {
+    "models": {
+     "EloFD": 0.4282
+    },
+    "mkt": 0.3246,
+    "nbooks": 1,
+    "blend_p": 0.3764,
+    "elo_only": true
+   },
+   "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/summary?event=401899516",
+   "reasoning": "scan PASS EV=7.27% models=['EloFD']; scan stake $1.97 (raw 1.97; A4/LEDGER applied in scan.py); LEARNING MODE (bank $400.82 ≤ -10% vs $500): half stake → $1.0; NEWS clear → TITAN APPROVED at $1.0",
+   "scan_id": "espn401899516",
+   "learning_mode": true,
+   "elo_only": true,
+   "result": "lost",
+   "pl_usd": -1.0,
+   "settled_at": "2026-12-07 18:39 (Tbilisi)",
+   "final_score": "Hellas Verona 2, Palermo 2 (FT)",
+   "score": "Hellas Verona 2, Palermo 2 (FT)",
+   "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/summary?event=401899516",
+   "settle_source": "ESPN ita.2 event 401899516 STATUS_FULL_TIME, draw",
+   "closing_odds": 2.8,
+   "closing_fair_odds": 2.9815,
+   "clv_pct": -4.41,
+   "closing_book": "DraftKings (ESPN pickcenter) {'home': '+150', 'away': '+180', 'draw': '+225'}",
+   "closing_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/summary?event=401899516",
+   "closing_note": "DraftKings close via ESPN pickcenter {'home': '+150', 'away': '+180', 'draw': '+225'}; no-vig fair 2.9815; recorded MID 2026-12-07 18:39 (Tbilisi)",
+   "postmortem": {
+    "time": "2026-12-07 18:39 (Tbilisi)",
+    "cause": "price+variance",
+    "clv_sign": "−",
+    "note": "CLV -4.41% (2.85 vs DraftKings no-vig close 2.9815); final Hellas Verona 2, Palermo 2 (FT). Market moved against us before kick-off (price), then lost — no rule break.",
+    "lesson": null
+   }
+  },
+  {
+   "id": "B762",
+   "sport": "NFL",
+   "league": "nfl",
+   "event": "Philadelphia Eagles @ Arizona Cardinals",
+   "kickoff": "2026-12-07 01:05",
+   "selection": "Arizona Cardinals",
+   "odds": 2.87,
+   "book": "Action Network real book id68",
+   "p": 0.3854,
+   "implied_pct": 34.8,
+   "edge_pct": 10.62,
+   "stake": 2.5,
+   "status": "settled",
+   "opened_at": "2026-12-01 18:47 (Tbilisi)",
+   "odds_time": "2026-12-01 18:47 (Tbilisi)",
+   "model_inputs": {
+    "models": {
+     "ESPN": 0.366,
+     "DRatings": 0.503
+    },
+    "mkt": 0.3364,
+    "nbooks": 5,
+    "blend_p": 0.3854,
+    "elo_only": false
+   },
+   "odds_source_url": "https://api.actionnetwork.com/web/v2/scoreboard/nfl (scan/2026-12-01_1839 id=291017)",
+   "reasoning": "scan PASS EV=10.62% models=['ESPN', 'DRatings']; scan stake $5.0 (raw 5.68; A4/LEDGER applied in scan.py); LEARNING MODE (bank $400.44 ≤ -10% vs $500): half stake → $2.5; NEWS clear → TITAN APPROVED at $2.5",
+   "scan_id": "291017",
+   "learning_mode": true,
+   "result": "won",
+   "pl_usd": 4.68,
+   "settled_at": "2026-12-07 18:39 (Tbilisi)",
+   "final_score": "Arizona Cardinals 39, Philadelphia Eagles 38 (FT)",
+   "score": "Arizona Cardinals 39, Philadelphia Eagles 38 (FT)",
+   "result_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873104",
+   "settle_source": "ESPN nfl event 401873104 STATUS_FINAL, Arizona Cardinals winner",
+   "closing_odds": 2.71,
+   "closing_fair_odds": 2.8185,
+   "clv_pct": 1.83,
+   "closing_book": "DraftKings (ESPN pickcenter) {'home': '+171', 'away': '-204'}",
+   "closing_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873104",
+   "closing_note": "DraftKings close via ESPN pickcenter {'home': '+171', 'away': '-204'}; no-vig fair 2.8185; recorded MID 2026-12-07 18:39 (Tbilisi)"
+  },
+  {
+   "id": "B767",
+   "sport": "Polymarket",
+   "league": "soc_por.1",
+   "event": "Gil Vicente @ Estrela",
+   "kickoff": "2026-12-06 19:30",
+   "selection": "Gil Vicente",
+   "odds": 2.703,
+   "book": "Polymarket ask",
+   "p": 0.3908,
+   "implied_pct": 37.0,
+   "edge_pct": 5.62,
+   "stake": 1.66,
+   "status": "settled",
+   "opened_at": "2026-12-01 18:47 (Tbilisi)",
+   "odds_time": "2026-12-01 18:47 (Tbilisi)",
+   "model_inputs": {
+    "models": {
+     "EloFD": 0.441,
+     "DRatings": 0.411
+    },
+    "mkt": 0.3556,
+    "nbooks": 1,
+    "blend_p": 0.3908,
+    "elo_only": false
+   },
+   "odds_source_url": "https://gamma-api.polymarket.com/markets?slug=por-ama-gil-2026-12-06-gil",
+   "reasoning": "scan PASS EV=5.62% models=['EloFD', 'DRatings']; scan stake $3.31 (raw 3.31; A4/LEDGER applied in scan.py); LEARNING MODE (bank $400.44 ≤ -10% vs $500): half stake → $1.66; NEWS clear → TITAN APPROVED at $1.66",
+   "scan_id": "pm:por-ama-gil-2026-12-06-gil",
+   "learning_mode": true,
+   "polymarket_slug": "por-ama-gil-2026-12-06-gil",
+   "outcome_price": 0.37,
+   "match_check": {
+    "status": "ok",
+    "issues": [],
+    "pm_title": "CF Estrela da Amadora vs. Gil Vicente FC",
+    "pm_league": "POR1",
+    "pm_kickoff_utc": "2026-12-06T15:30Z",
+    "checked": "2026-12-01 18:47 (Tbilisi)",
+    "rule": "L007"
+   },
+   "tb1_dog_25_40": true,
+   "result": "lost",
+   "pl_usd": -1.66,
+   "settled_at": "2026-12-07 18:39 (Tbilisi)",
+   "final_score": "Estrela 1, Gil Vicente 0 (FT)",
+   "score": "Estrela 1, Gil Vicente 0 (FT)",
+   "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885383",
+   "settle_source": "ESPN por.1 event 401885383 STATUS_FULL_TIME, Estrela winner; Polymarket resolved Yes=0.0 (umaResolutionStatus resolved)",
+   "closing_odds": 2.3,
+   "closing_fair_odds": 2.4489,
+   "clv_pct": 10.38,
+   "closing_book": "DraftKings (ESPN pickcenter) {'home': '+215', 'away': '+130', 'draw': '+220'}",
+   "closing_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885383",
+   "closing_note": "DraftKings close via ESPN pickcenter {'home': '+215', 'away': '+130', 'draw': '+220'}; no-vig fair 2.4489; recorded MID 2026-12-07 18:39 (Tbilisi); Polymarket price vs book no-vig close of the same team-win outcome",
+   "postmortem": {
+    "time": "2026-12-07 18:39 (Tbilisi)",
+    "cause": "variance",
+    "clv_sign": "+",
+    "note": "CLV +10.38% (2.703 vs DraftKings no-vig close 2.4489); final Estrela 1, Gil Vicente 0 (FT). Price beat the close — loss is variance.",
+    "lesson": null
+   }
+  },
+  {
+   "id": "B777",
+   "sport": "Polymarket",
+   "league": "epl",
+   "event": "Fulham @ Everton",
+   "kickoff": "2026-12-06 18:00",
+   "selection": "Everton",
+   "odds": 2.439,
+   "book": "Polymarket ask",
+   "p": 0.4509,
+   "implied_pct": 41.0,
+   "edge_pct": 9.98,
+   "stake": 2.5,
+   "status": "settled",
+   "opened_at": "2026-12-03 18:45 (Tbilisi)",
+   "odds_time": "2026-12-03 18:45 (Tbilisi)",
+   "model_inputs": {
+    "models": {
+     "EloFD": 0.4587,
+     "DRatings": 0.537
+    },
+    "mkt": 0.404,
+    "nbooks": 4,
+    "blend_p": 0.4509,
+    "elo_only": false
+   },
+   "odds_source_url": "https://gamma-api.polymarket.com/markets?slug=epl-eve-ful-2026-12-06-eve",
+   "reasoning": "scan PASS EV=9.98% models=['EloFD', 'DRatings']; scan stake $5.0 (raw 6.94; A4/LEDGER applied in scan.py); LEARNING MODE (bank $400.15 ≤ -10% vs $500): half stake → $2.5; NEWS clear → TITAN APPROVED at $2.5",
+   "scan_id": "pm:epl-eve-ful-2026-12-06-eve",
+   "learning_mode": true,
+   "polymarket_slug": "epl-eve-ful-2026-12-06-eve",
+   "outcome_price": 0.41,
+   "match_check": {
+    "status": "ok",
+    "issues": [],
+    "pm_title": "Everton FC vs. Fulham FC",
+    "pm_league": "ENG1",
+    "pm_kickoff_utc": "2026-12-06T14:00:00.000Z",
+    "checked": "2026-12-03 18:45 (Tbilisi)",
+    "rule": "L007"
+   },
+   "result": "lost",
+   "pl_usd": -2.5,
+   "settled_at": "2026-12-07 18:39 (Tbilisi)",
+   "final_score": "Everton 2, Fulham 2 (FT)",
+   "score": "Everton 2, Fulham 2 (FT)",
+   "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879212",
+   "settle_source": "ESPN eng.1 event 401879212 STATUS_FULL_TIME, draw; Polymarket resolved Yes=0.0 (umaResolutionStatus resolved)",
+   "closing_odds": 2.25,
+   "closing_fair_odds": 2.3639,
+   "clv_pct": 3.18,
+   "closing_book": "DraftKings (ESPN pickcenter) {'home': '+125', 'away': '+235', 'draw': '+225'}",
+   "closing_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879212",
+   "closing_note": "DraftKings close via ESPN pickcenter {'home': '+125', 'away': '+235', 'draw': '+225'}; no-vig fair 2.3639; recorded MID 2026-12-07 18:39 (Tbilisi); Polymarket price vs book no-vig close of the same team-win outcome",
+   "postmortem": {
+    "time": "2026-12-07 18:39 (Tbilisi)",
+    "cause": "variance",
+    "clv_sign": "+",
+    "note": "CLV +3.18% (2.439 vs DraftKings no-vig close 2.3639); final Everton 2, Fulham 2 (FT). Price beat the close — loss is variance.",
+    "lesson": null
+   }
+  },
+  {
+   "id": "B783",
+   "sport": "Polymarket",
+   "league": "soc_nor.1",
+   "event": "Sandefjord @ Hamarkameratene",
+   "kickoff": "2026-12-06 22:15",
+   "selection": "Sandefjord",
+   "odds": 2.778,
+   "book": "Polymarket ask",
+   "p": 0.3859,
+   "implied_pct": 36.0,
+   "edge_pct": 7.19,
+   "stake": 2.03,
+   "status": "settled",
+   "opened_at": "2026-12-03 18:45 (Tbilisi)",
+   "odds_time": "2026-12-03 18:45 (Tbilisi)",
+   "model_inputs": {
+    "models": {
+     "DRatings": 0.435
+    },
+    "mkt": 0.3369,
+    "nbooks": 1,
+    "blend_p": 0.3859,
+    "elo_only": false
+   },
+   "odds_source_url": "https://gamma-api.polymarket.com/markets?slug=nor-ham-san-2026-12-06-san",
+   "reasoning": "scan PASS EV=7.19% models=['DRatings']; scan stake $4.06 (raw 4.06; A4/LEDGER applied in scan.py); LEARNING MODE (bank $400.15 ≤ -10% vs $500): half stake → $2.03; NEWS clear → TITAN APPROVED at $2.03",
+   "scan_id": "pm:nor-ham-san-2026-12-06-san",
+   "learning_mode": true,
+   "polymarket_slug": "nor-ham-san-2026-12-06-san",
+   "outcome_price": 0.36,
+   "match_check": {
+    "status": "ok",
+    "issues": [],
+    "pm_title": "Hamarkameratene vs. Sandefjord Fotball",
+    "pm_league": "NOR1",
+    "pm_kickoff_utc": "2026-12-06T18:15Z",
+    "checked": "2026-12-03 18:45 (Tbilisi)",
+    "rule": "L007"
+   },
+   "tb1_dog_25_40": true,
+   "result": "lost",
+   "pl_usd": -2.03,
+   "settled_at": "2026-12-07 18:39 (Tbilisi)",
+   "final_score": "Hamarkameratene 3, Sandefjord 3 (FT)",
+   "score": "Hamarkameratene 3, Sandefjord 3 (FT)",
+   "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/summary?event=401843505",
+   "settle_source": "ESPN nor.1 event 401843505 STATUS_FULL_TIME, draw; Polymarket resolved Yes=0.0 (umaResolutionStatus resolved)",
+   "closing_odds": 2.4,
+   "closing_fair_odds": 2.548,
+   "clv_pct": 9.03,
+   "closing_book": "DraftKings (ESPN pickcenter) {'home': '+185', 'away': '+140', 'draw': '+240'}",
+   "closing_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/summary?event=401843505",
+   "closing_note": "DraftKings close via ESPN pickcenter {'home': '+185', 'away': '+140', 'draw': '+240'}; no-vig fair 2.548; recorded MID 2026-12-07 18:39 (Tbilisi); Polymarket price vs book no-vig close of the same team-win outcome",
+   "postmortem": {
+    "time": "2026-12-07 18:39 (Tbilisi)",
+    "cause": "variance",
+    "clv_sign": "+",
+    "note": "CLV +9.03% (2.778 vs DraftKings no-vig close 2.548); final Hamarkameratene 3, Sandefjord 3 (FT). Price beat the close — loss is variance.",
+    "lesson": null
+   }
   }
  ],
  "positions": [
@@ -38958,7 +39051,7 @@
    "stop_loss": 312.8,
    "take_profit": 386.79,
    "thesis": "Apple სტაბილურ აღმავალ ტრენდშია: ფასი MA20 ($334.5) და MA50 ",
-   "last_price": 345.87,
+   "last_price": 350.36,
    "adds": [
     {
      "date": "2026-10-14",
@@ -38979,7 +39072,7 @@
    "stop_loss": 84.46,
    "take_profit": 105.57,
    "thesis": "CPI hot day: defensive consumer staple add (no MA filter on stocks)",
-   "last_price": 95.72
+   "last_price": 96.61
   },
   {
    "symbol": "V",
@@ -38987,7 +39080,7 @@
    "qty": 0.0250528,
    "entry_price": 399.157,
    "cost_usd": 10.0,
-   "last_price": 430.97,
+   "last_price": 436.11,
    "opened_at": "2026-10-15 18:59 (Tbilisi)",
    "stop_loss": 367.22,
    "take_profit": 455.04,
@@ -40471,6 +40564,14 @@
    "total_value": 394.47,
    "cash": 344.3472,
    "btc_bench": 280.71
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "MID",
+   "time": "2026-12-07 18:47 (Tbilisi)",
+   "total_value": 392.32,
+   "cash": 351.5222,
+   "btc_bench": 281.29
   }
  ],
  "benchmarks_start": {
@@ -197780,6 +197881,1332 @@
    },
    "settle_note": "ESPN/gamma finals: 3 settled 0W/3L -5.3 — B774 Salford City lost (Tranmere Rovers 2, Salford City 1); B778 Cesena lost (Cesena 0, Carrarese 2); B758 Mateusz Rebecki lost (Elves Brener def. Mateusz Rębecki (FINAL)). Left open (not final / B294 postponed): B777.",
    "closed_at": "2026-12-06 18:49 (Tbilisi)"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "MID",
+   "time": "2026-12-07 18:39 (Tbilisi)",
+   "status": "complete",
+   "note": "DRAWDOWN FULL STOP (bank $392.32, mode stop) → 0 new bets/buys (10 scan-PASS candidates skipped, X/NEWS check not run since no bet was possible). MID: 0 new bets (scan 10 PASS), TITAN blocked 0, shrunk 0, settled 5 (-2.51), ledger 5, post-mortems 4, no new lessons, halving OFF (owner), BTC no buy (<MA20/SMA50), stocks: SL none / TP none, 0 new buys (no tested entry rule), tokens 0 bought (gate closed); Post-unhalve tracking (bets ≥2026-10-28 02:44): Football 28W/41L +21.71, Polymarket 55W/105L -20.06, NBA 8W/22L -28.25",
+   "ledger": [
+    {
+     "id": "B756",
+     "odds": 2.85,
+     "close": 2.8,
+     "fair": 2.9815,
+     "clv_pct": -4.41,
+     "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/summary?event=401899516"
+    },
+    {
+     "id": "B762",
+     "odds": 2.87,
+     "close": 2.71,
+     "fair": 2.8185,
+     "clv_pct": 1.83,
+     "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873104"
+    },
+    {
+     "id": "B767",
+     "odds": 2.703,
+     "close": 2.3,
+     "fair": 2.4489,
+     "clv_pct": 10.38,
+     "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885383"
+    },
+    {
+     "id": "B777",
+     "odds": 2.439,
+     "close": 2.25,
+     "fair": 2.3639,
+     "clv_pct": 3.18,
+     "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879212"
+    },
+    {
+     "id": "B783",
+     "odds": 2.778,
+     "close": 2.4,
+     "fair": 2.548,
+     "clv_pct": 9.03,
+     "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/summary?event=401843505"
+    }
+   ],
+   "postmortem": [
+    {
+     "id": "B756",
+     "cause": "price+variance",
+     "clv_pct": -4.41,
+     "note": "CLV -4.41% (2.85 vs DraftKings no-vig close 2.9815); final Hellas Verona 2, Palermo 2 (FT). Market moved against us before kick-off (price), then lost — no rule break.",
+     "lesson": null
+    },
+    {
+     "id": "B767",
+     "cause": "variance",
+     "clv_pct": 10.38,
+     "note": "CLV +10.38% (2.703 vs DraftKings no-vig close 2.4489); final Estrela 1, Gil Vicente 0 (FT). Price beat the close — loss is variance.",
+     "lesson": null
+    },
+    {
+     "id": "B777",
+     "cause": "variance",
+     "clv_pct": 3.18,
+     "note": "CLV +3.18% (2.439 vs DraftKings no-vig close 2.3639); final Everton 2, Fulham 2 (FT). Price beat the close — loss is variance.",
+     "lesson": null
+    },
+    {
+     "id": "B783",
+     "cause": "variance",
+     "clv_pct": 9.03,
+     "note": "CLV +9.03% (2.778 vs DraftKings no-vig close 2.548); final Hamarkameratene 3, Sandefjord 3 (FT). Price beat the close — loss is variance.",
+     "lesson": null
+    }
+   ],
+   "not_final_left_open": [],
+   "research": {
+    "settled": [
+     {
+      "id": "B756",
+      "event": "Palermo @ Hellas Verona",
+      "sel": "Palermo",
+      "odds": 2.85,
+      "stake": 1.0,
+      "result": "lost",
+      "pl_usd": -1.0,
+      "score": "Hellas Verona 2, Palermo 2",
+      "sport": "Football"
+     },
+     {
+      "id": "B762",
+      "event": "Philadelphia Eagles @ Arizona Cardinals",
+      "sel": "Arizona Cardinals",
+      "odds": 2.87,
+      "stake": 2.5,
+      "result": "won",
+      "pl_usd": 4.68,
+      "score": "Arizona Cardinals 39, Philadelphia Eagles 38",
+      "sport": "NFL"
+     },
+     {
+      "id": "B767",
+      "event": "Gil Vicente @ Estrela",
+      "sel": "Gil Vicente",
+      "odds": 2.703,
+      "stake": 1.66,
+      "result": "lost",
+      "pl_usd": -1.66,
+      "score": "Estrela 1, Gil Vicente 0",
+      "sport": "Polymarket"
+     },
+     {
+      "id": "B777",
+      "event": "Fulham @ Everton",
+      "sel": "Everton",
+      "odds": 2.439,
+      "stake": 2.5,
+      "result": "lost",
+      "pl_usd": -2.5,
+      "score": "Everton 2, Fulham 2",
+      "sport": "Polymarket"
+     },
+     {
+      "id": "B783",
+      "event": "Sandefjord @ Hamarkameratene",
+      "sel": "Sandefjord",
+      "odds": 2.778,
+      "stake": 2.03,
+      "result": "lost",
+      "pl_usd": -2.03,
+      "score": "Hamarkameratene 3, Sandefjord 3",
+      "sport": "Polymarket"
+     }
+    ],
+    "note": "MID paper cycle 2026-12-07 (only cycle of the day)",
+    "x_context": [
+     {
+      "type": "crypto",
+      "text": "BTC hit ~$40.95K (lowest since Jan 2024) before rebounding toward ~$46–48K; spot BTC ETFs −$1.8B net outflows last week (Dec 3 −$716M, Dec 4 −$536M); ETH ETFs 15-day outflow streak; Fed rate decision Dec 9",
+      "source": "https://x.com/ReYsHi77/status/2129868805975556138",
+      "time": "2026-12-07 13:21 (Tbilisi)"
+     },
+     {
+      "type": "crypto",
+      "text": "Weekly review Nov 30–Dec 6: BTC −22.64%, ETH −13.54%, SOL −14.27%; >$7B liquidations over two days; weekly close ~$46.4K",
+      "source": "https://x.com/BeatQuant/status/2129836809949741247",
+      "time": "2026-12-07 11:14 (Tbilisi)"
+     },
+     {
+      "type": "sports",
+      "text": "Open-bet team news: Stuttgart (our B759 side) Mittelstädt out (muscular); Lecce (our B779 side) Medon Berisha grade-1 thigh strain, ~2–3 weeks; Venezia (B764 opponent) Franjic expected back. Context only — bets already open, no action (news may only block/shrink new bets).",
+      "source": "https://x.com/injuryreportst/status/2129877518379540598 ; https://x.com/onPitch_gg/status/2129926151254495454",
+      "time": "2026-12-07 18:45 (Tbilisi)"
+     }
+    ],
+    "btc_hold": "NO BUY: BTC 46352 < MA20 56911 (below SMA50 68442) → trend gate closed; hold existing crypto lots (stops not hit); crypto $0.00",
+    "btc": 46352,
+    "btc_ma20": 56910.86,
+    "btc_ma50": 68441.6,
+    "tokens_passed": 71,
+    "tokens_bought": 0,
+    "new_bet_ids": [],
+    "stocks": [],
+    "crypto": [],
+    "token_review": [],
+    "titan_blocked": 0,
+    "titan_shrunk": 0,
+    "nova_approved": 0,
+    "x_calls": 2,
+    "stops_hit": [],
+    "tp_hit": [],
+    "pm_mismatch": [],
+    "closed_trades": []
+   },
+   "funnel": {
+    "stamp": "2026-12-07_1840",
+    "time": "2026-12-07 18:40 (Tbilisi)",
+    "dry_run": false,
+    "fetch_s": 369,
+    "funnel": {
+     "options_AN": 11976,
+     "events_AN": 903,
+     "events_ESPN": 1441,
+     "options_ESPN": 1462,
+     "elo_countries_accepted": 25,
+     "model_rows_ESPN": 733,
+     "model_rows_DR": 202,
+     "model_rows_FTS": 38,
+     "events_upcoming": 1107,
+     "selections_priced": 2540,
+     "elo_matched_events": 192,
+     "selections_consensus": 962,
+     "with_model": 787,
+     "with_1_model": 571,
+     "with_2plus_model": 216,
+     "drop_too_few_books": 1570,
+     "drop_no_model": 175,
+     "drop_nhl_calibration": 8,
+     "gate_ev<3": 670,
+     "gate_model_ev<=0": 9,
+     "gate_A3_range": 48,
+     "gate_PASS": 9,
+     "gate_odds>5": 38,
+     "gate_V2_odds>2.99": 3,
+     "gate_dup_open": 1,
+     "gate_L004_single_model_gap": 7,
+     "gate_TITAN_elo_disagree>10pt": 2,
+     "options_Polymarket": 38138,
+     "pm_markets": 19069,
+     "pm_liq1k": 5900,
+     "pm_sports_ml": 1242,
+     "pm_drop_L007_no_strict_match": 125,
+     "pm_drop_L007_league_unmapped": 123,
+     "pm_matched_model": 220,
+     "pm_gate_ev<3": 169,
+     "pm_gate_model_ev<=0": 6,
+     "pm_tb1_tagged": 74,
+     "pm_gate_PASS": 4,
+     "pm_tb1_tagged_pass": 2,
+     "pm_gate_TITAN_elo_disagree>10pt": 4,
+     "pm_gate_odds>5": 17,
+     "pm_gate_A3_range": 13,
+     "pm_gate_V2_odds>2.99": 6,
+     "pm_gate_dup_open": 1,
+     "dup_open": 2,
+     "bank_live": 391.95,
+     "bank_stale_overall_report": 394.47,
+     "drop_same_event": 2,
+     "prior_veto": 0,
+     "prior_veto_list_24h": 16,
+     "drop_TITAN_elo_only_over5": 1,
+     "ledger_halve_suppressed": 8,
+     "final_after_caps": 10,
+     "stake_total": 20.5,
+     "budget_caps": 128.07,
+     "v2_nba_shadow": 0,
+     "v2_nba_shadow_clean": 0,
+     "tokens_daily_rule": "BTC gate closed, first token scan today",
+     "tokens_src_dexscreener_tokens": 53,
+     "tokens_gt_pages_ok": 40,
+     "tokens_src_gt_pools": 800,
+     "tokens_gt_pages_failed": 0,
+     "tokens_gt_429_events": 0,
+     "tokens_gt_fetch_seconds": 86,
+     "tokens_tokens_fetch_failed": 0,
+     "tokens_tokens_fetch_failed_detail": [],
+     "tokens_tokens_unique": 687,
+     "tokens_tokens_pairs_fetch_failed": 0,
+     "tokens_tokens_with_pairs": 685,
+     "tokens_chain_solana": 189,
+     "tokens_chain_robinhood": 4,
+     "tokens_chain_elysium": 6,
+     "tokens_chain_ethereum": 138,
+     "tokens_chain_bsc": 179,
+     "tokens_chain_base": 169,
+     "tokens_gate_liquidity": 351,
+     "tokens_gate_too_new": 106,
+     "tokens_gate_pass": 110,
+     "tokens_gate_thin_liq_fdv": 93,
+     "tokens_gate_low_activity": 22,
+     "tokens_gate_rug_dump": 1,
+     "tokens_gate_pump": 2,
+     "tokens_safety_pass": 71,
+     "tokens_safety_fail": 30,
+     "tokens_safety_unverified": 9,
+     "tokens_passed_safety": 71,
+     "options_scanned_total": 52261
+    },
+    "coverage_events_by_sport": {
+     "soccer": 326,
+     "ncaab": 523,
+     "nba": 88,
+     "ncaaf": 41,
+     "nhl": 103,
+     "nfl": 16,
+     "ufc": 10
+    },
+    "note": "paper only; TITAN veto still applies after this funnel"
+   },
+   "desk": {
+    "scout": {
+     "scanned": 52261,
+     "candidates": [
+      {
+       "name": "Iowa Hawkeyes",
+       "type": "ncaab",
+       "score": 57,
+       "why": "EV 7.03% @1.82 models=['ESPN', 'DRatings']"
+      },
+      {
+       "name": "Atlanta Falcons",
+       "type": "nfl",
+       "score": 55,
+       "why": "EV 5.62% @2.63 models=['ESPN']"
+      },
+      {
+       "name": "Levante",
+       "type": "Polymarket",
+       "score": 61,
+       "why": "EV 11.11% @2.703 models=['EloFD']"
+      },
+      {
+       "name": "Hamburger SV",
+       "type": "Polymarket",
+       "score": 56,
+       "why": "EV 6.57% @2.381 models=['EloFD']"
+      },
+      {
+       "name": "Southeastern Louisiana Lions",
+       "type": "ncaab",
+       "score": 53,
+       "why": "EV 3.73% @2.25 models=['ESPN', 'DRatings']"
+      },
+      {
+       "name": "Iowa Hawkeyes",
+       "type": "ncaaf",
+       "score": 54,
+       "why": "EV 4.24% @2.85 models=['ESPN']"
+      },
+      {
+       "name": "Levante",
+       "type": "soccer",
+       "score": 54,
+       "why": "EV 4.48% @2.55 models=['EloFD']"
+      },
+      {
+       "name": "Catanzaro",
+       "type": "Polymarket",
+       "score": 54,
+       "why": "EV 4.35% @2.326 models=['EloFD']"
+      },
+      {
+       "name": "PAOK",
+       "type": "soccer",
+       "score": 54,
+       "why": "EV 4.09% @2.8 models=['EloFD']"
+      },
+      {
+       "name": "Portsmouth",
+       "type": "Polymarket",
+       "score": 53,
+       "why": "EV 3.08% @2.564 models=['EloFD', 'DRatings']"
+      }
+     ],
+     "funnel_summary": {
+      "options_scanned_total": 52261,
+      "with_model": 787,
+      "gate_PASS": 9,
+      "pm_gate_PASS": 4,
+      "dup_open": 2,
+      "prior_veto": 0,
+      "final_after_caps": 10,
+      "pm_tb1_tagged": 74,
+      "pm_tb1_tagged_pass": 2,
+      "tokens_tokens_unique": 687,
+      "tokens_passed_safety": 71,
+      "stake_total": 20.5,
+      "budget_caps": 128.07
+     }
+    },
+    "charts": {
+     "setups": [
+      {
+       "candidate": "BTC",
+       "trend": "down",
+       "entry": 46379.68,
+       "tp": 50090.05,
+       "stop": 44060.7,
+       "support": 43042.39,
+       "resistance": 62996.68,
+       "prices": [
+        62996.68,
+        61921.36,
+        58817.93,
+        60121.3,
+        61172.02,
+        61227.55,
+        59758.92,
+        60374.15,
+        60510.4,
+        59871.67,
+        59331.45,
+        59962.54,
+        59551.73,
+        59632.82,
+        58890.49,
+        52885.58,
+        45365.09,
+        43042.39,
+        46403.46,
+        46379.68
+       ]
+      },
+      {
+       "candidate": "SPY",
+       "trend": "down",
+       "entry": 723.03,
+       "tp": 780.87,
+       "stop": 686.88,
+       "support": 689.81,
+       "resistance": 759.81,
+       "prices": [
+        752.69,
+        749.92,
+        759.81,
+        757.12,
+        754.37,
+        739.95,
+        732.44,
+        730.2,
+        715.87,
+        689.81,
+        722.29,
+        718.78,
+        716.7,
+        728.32,
+        732.92,
+        739.05,
+        738.86,
+        739.18,
+        728.08,
+        723.03
+       ]
+      },
+      {
+       "candidate": "MSFT",
+       "trend": "down",
+       "entry": 458.02,
+       "tp": 494.66,
+       "stop": 435.12,
+       "support": 450.0,
+       "resistance": 545.18,
+       "prices": [
+        545.18,
+        533.16,
+        521.13,
+        523.0,
+        523.88,
+        517.99,
+        506.24,
+        508.29,
+        498.3,
+        484.52,
+        492.5,
+        496.13,
+        489.93,
+        492.85,
+        487.2,
+        475.46,
+        476.54,
+        467.11,
+        450.0,
+        458.02
+       ]
+      },
+      {
+       "candidate": "COST",
+       "trend": "up",
+       "entry": 1116.2,
+       "tp": 1205.5,
+       "stop": 1060.39,
+       "support": 1066.14,
+       "resistance": 1116.2,
+       "prices": [
+        1066.18,
+        1066.14,
+        1087.61,
+        1092.21,
+        1106.21,
+        1113.74,
+        1110.08,
+        1096.62,
+        1093.83,
+        1102.15,
+        1097.91,
+        1091.71,
+        1086.81,
+        1097.81,
+        1079.73,
+        1077.06,
+        1090.29,
+        1095.26,
+        1105.04,
+        1116.2
+       ]
+      },
+      {
+       "candidate": "BRK-B",
+       "trend": "up",
+       "entry": 585.88,
+       "tp": 632.75,
+       "stop": 556.59,
+       "support": 570.0,
+       "resistance": 592.94,
+       "prices": [
+        575.25,
+        583.34,
+        588.24,
+        589.83,
+        592.94,
+        592.85,
+        586.76,
+        574.62,
+        572.04,
+        570.0,
+        572.36,
+        577.21,
+        579.32,
+        580.79,
+        574.12,
+        573.72,
+        575.96,
+        574.46,
+        581.95,
+        585.88
+       ]
+      },
+      {
+       "candidate": "XOM",
+       "trend": "up",
+       "entry": 164.05,
+       "tp": 177.17,
+       "stop": 155.85,
+       "support": 156.9,
+       "resistance": 170.59,
+       "prices": [
+        164.73,
+        164.47,
+        166.71,
+        169.78,
+        170.59,
+        166.87,
+        167.21,
+        160.58,
+        158.93,
+        159.99,
+        156.9,
+        158.23,
+        158.08,
+        160.18,
+        161.5,
+        162.11,
+        163.06,
+        161.37,
+        162.3,
+        164.05
+       ]
+      },
+      {
+       "candidate": "CRM",
+       "trend": "down",
+       "entry": 185.77,
+       "tp": 200.63,
+       "stop": 176.48,
+       "support": 180.23,
+       "resistance": 218.01,
+       "prices": [
+        214.94,
+        213.48,
+        218.01,
+        217.57,
+        217.84,
+        214.83,
+        194.52,
+        190.4,
+        183.31,
+        180.62,
+        185.46,
+        193.26,
+        197.21,
+        198.21,
+        193.56,
+        194.49,
+        192.37,
+        182.88,
+        180.23,
+        185.77
+       ]
+      },
+      {
+       "candidate": "LLY",
+       "trend": "up",
+       "entry": 1415.81,
+       "tp": 1529.07,
+       "stop": 1345.02,
+       "support": 1347.11,
+       "resistance": 1443.5,
+       "prices": [
+        1411.95,
+        1432.29,
+        1437.29,
+        1427.28,
+        1443.5,
+        1431.67,
+        1415.55,
+        1382.75,
+        1351.12,
+        1347.11,
+        1364.6,
+        1407.59,
+        1392.22,
+        1392.38,
+        1394.32,
+        1376.94,
+        1410.55,
+        1390.95,
+        1424.07,
+        1415.81
+       ]
+      }
+     ]
+    },
+    "news": {
+     "items": [
+      {
+       "candidate": "Iowa Hawkeyes",
+       "stance": "bullish",
+       "text": "Iowa Hawkeyes @1.82: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Atlanta Falcons",
+       "stance": "bullish",
+       "text": "Atlanta Falcons @2.63: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Levante",
+       "stance": "bullish",
+       "text": "Levante @2.703: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Hamburger SV",
+       "stance": "bullish",
+       "text": "Hamburger SV @2.381: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Southeastern Louisiana Lions",
+       "stance": "bullish",
+       "text": "Southeastern Louisiana Lions @2.25: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Iowa Hawkeyes",
+       "stance": "bullish",
+       "text": "Iowa Hawkeyes @2.85: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Levante",
+       "stance": "bullish",
+       "text": "Levante @2.55: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Catanzaro",
+       "stance": "bullish",
+       "text": "Catanzaro @2.326: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "PAOK",
+       "stance": "bullish",
+       "text": "PAOK @2.8: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Portsmouth",
+       "stance": "bullish",
+       "text": "Portsmouth @2.564: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      }
+     ]
+    },
+    "sentiment": {
+     "items": [
+      {
+       "candidate": "Iowa Hawkeyes",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Atlanta Falcons",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Levante",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Hamburger SV",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Southeastern Louisiana L",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Iowa Hawkeyes",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Levante",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Catanzaro",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "PAOK",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Portsmouth",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      }
+     ],
+     "overall": 0.0
+    },
+    "skeptic": {
+     "reviews": [
+      {
+       "candidate": "Iowa Hawkeyes (Indiana Hoosiers @ Iowa Hawkeyes)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Iowa Hawkeyes @1.82: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Atlanta Falcons (Atlanta Falcons @ Cleveland Browns)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Atlanta Falcons @2.63: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Levante (Deportivo Alaves @ Levante)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Levante @2.703: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Hamburger SV (Schalke 04 @ Hamburger SV)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Hamburger SV @2.381: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Southeastern Louisiana Lions (Houston Christian Huskies @ Southeastern)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Southeastern Louisiana Lions @2.25: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Iowa Hawkeyes (Iowa Hawkeyes @ Tennessee Volunteers)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Iowa Hawkeyes @2.85: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Levante (Alavés @ Levante)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Levante @2.55: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Catanzaro (Virtus Entella @ Catanzaro)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Catanzaro @2.326: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "PAOK (Panathinaikos @ PAOK)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "PAOK @2.8: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Portsmouth (Portsmouth @ Preston North End)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Portsmouth @2.564: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      }
+     ],
+     "blocked_count": 0
+    },
+    "chief": {
+     "decisions": [
+      {
+       "candidate": "Iowa Hawkeyes (Indiana Hoosiers @ Iowa Hawkeyes)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Atlanta Falcons (Atlanta Falcons @ Cleveland Browns)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Levante (Deportivo Alaves @ Levante)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Hamburger SV (Schalke 04 @ Hamburger SV)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Southeastern Louisiana Lions (Houston Christian Huskies @ Southeas)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Iowa Hawkeyes (Iowa Hawkeyes @ Tennessee Volunteers)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Levante (Alavés @ Levante)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Catanzaro (Virtus Entella @ Catanzaro)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "PAOK (Panathinaikos @ PAOK)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Portsmouth (Portsmouth @ Preston North End)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      }
+     ],
+     "desk_pl_today": -2.51
+    },
+    "agents": [
+     {
+      "id": "ATLAS",
+      "name": "ATLAS",
+      "role_ka": "სკაუტი — ყველა ბაზრის სკანი",
+      "group": "HQ",
+      "proposals": 10,
+      "approved": 0,
+      "blocked": 0,
+      "note": "სკანი 52261 ოფცია; with_model 787; PASS 9+PM 4 → caps 10 (dup_open 2, prior_veto 0); NEWS/TITAN-ის შემდეგ 0"
+     },
+     {
+      "id": "VEGA",
+      "name": "VEGA",
+      "role_ka": "ჩარტები — ტრენდი/შესვლა/სტოპი",
+      "group": "HQ",
+      "proposals": 8,
+      "approved": 0,
+      "blocked": 0,
+      "note": "CG/Yahoo real history; BTC 46352 vs MA20 56911 & SMA50 68442 (BTC < MA20 → gate closed); ETH/SOL checked vs SMA50; stops hit none, TP none"
+     },
+     {
+      "id": "ORION",
+      "name": "ORION",
+      "role_ka": "სიახლეები — წყაროთი",
+      "group": "HQ",
+      "proposals": 10,
+      "approved": 0,
+      "blocked": 0,
+      "note": "X search_posts_all (2 calls)"
+     },
+     {
+      "id": "LUNA",
+      "name": "LUNA",
+      "role_ka": "სენტიმენტი — X",
+      "group": "HQ",
+      "proposals": 10,
+      "approved": 0,
+      "blocked": 0,
+      "note": "overall 0.0"
+     },
+     {
+      "id": "TITAN",
+      "name": "TITAN",
+      "role_ka": "სკეპტიკოსი — ვეტოს უფლებით",
+      "group": "HQ",
+      "proposals": 10,
+      "approved": 0,
+      "blocked": 0,
+      "note": "ფსონები: სკანის 10 PASS → 0 ვეტო (არა), 0 შემცირება (არა); კრიპტო/ტოკენები: BTC < MA20 და SMA50 → კარიბჭე დახურულია"
+     },
+     {
+      "id": "NOVA",
+      "name": "NOVA",
+      "role_ka": "მთავარი — საბოლოო განაწილება",
+      "group": "HQ",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "0 ფსონი (none); ბიუჯეტი ქეპებში $0.00 (ღია ≤35%, ქეში ≥10%)"
+     },
+     {
+      "id": "NEWS",
+      "name": "SHERLOCK",
+      "role_ka": "სიახლეები/X ყოველ კანდიდატზე",
+      "group": "specialist",
+      "proposals": 10,
+      "approved": 0,
+      "blocked": 0,
+      "note": "10 PASS კანდიდატი → 2 x-call (search_posts_all): 0 ბლოკი, 0 შემცირება, 0 clear, 10 არ შემოწმდა (სრული გაჩერება — ფსონი შეუძლებელია, X-ბიუჯეტი არ დაიხარჯა)"
+     },
+     {
+      "id": "POSTMORTEM",
+      "name": "DOC",
+      "role_ka": "წაგებების ღრმა ანალიზი → გაკვეთილები",
+      "group": "specialist",
+      "proposals": 4,
+      "approved": 0,
+      "blocked": 0,
+      "note": "4 post-mortem: B756 price+variance, B767 variance, B777 variance, B783 variance; 5 bets settled since MID 1206 (1W/4L, −$2.51): B762 Arizona Cardinals W +4.68 (39-38 vs Eagles, CLV +1.83%), B756 Palermo L −1.00 (2-2 at Verona, CLV −4.41%), B767 Gil Vicente L −1.66 (0-1 at Estrela, PM, CLV +10.38%), B777 Everton L −2.50 (2-2 Fulham, PM, CLV +3.18%), B783 Sandefjord L −2.03 (3-3 at HamKam, PM, CLV +9.03%). Three of four losses beat the close (variance; two were draws), B756 had −CLV (price). No rule break → no new lesson."
+     },
+     {
+      "id": "LEDGER",
+      "name": "PENNY",
+      "role_ka": "CLV აღრიცხვა სპორტების მიხედვით",
+      "group": "specialist",
+      "proposals": 5,
+      "approved": 0,
+      "blocked": 0,
+      "note": "DK close backfill 5/5; Football n=172 mean -5.26%; Polymarket n=294 mean -2.34%; halved=['Football', 'NCAAB', 'Polymarket']"
+     },
+     {
+      "id": "TIMING",
+      "name": "CHRONO",
+      "role_ka": "ადრე vs გვიან CLV",
+      "group": "specialist",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "refresh.py → timing.py"
+     },
+     {
+      "id": "SIMULATION",
+      "name": "TESLA",
+      "role_ka": "წესების სიმულაცია",
+      "group": "specialist",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "TB1 tag only: tagged 74, pass 2"
+     },
+     {
+      "id": "FOOTBALL",
+      "name": "PELE",
+      "role_ka": "ფეხბურთი — ლიგები და ევროთასები",
+      "group": "desk",
+      "proposals": 2,
+      "approved": 0,
+      "blocked": 0,
+      "note": "დასახლდა (Football/Polymarket): B756 Palermo -1.00, B767 Gil Vicente -1.66, B777 Everton -2.50, B783 Sandefjord -2.03; B294 გადადებული (ღია, standing skip); ჰალვინგი გამორთულია (მფლობელი 28 ოქტ.)"
+     },
+     {
+      "id": "BASKETBALL",
+      "name": "JORDAN",
+      "role_ka": "კალათბურთი — NBA / Euroleague",
+      "group": "desk",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "დასახლდა: არა; post-unhalve NBA 8W/22L -28.25 (წაგებაშია → მფლობელს ეცნობება); NBA real bets = 0 (V2-3); NBA shadow: 17 logged, 17 settled, P/L +17.82$ (not staked)"
+     },
+     {
+      "id": "USSPORTS",
+      "name": "BRADY",
+      "role_ka": "ამერიკული სპორტი — NFL/NCAAF/NCAAB/MLB/NHL",
+      "group": "desk",
+      "proposals": 4,
+      "approved": 0,
+      "blocked": 0,
+      "note": "დასახლდა: B762 Arizona Cardinals +4.68"
+     },
+     {
+      "id": "TENNIS",
+      "name": "ACE",
+      "role_ka": "ჩოგბურთი — ATP/WTA",
+      "group": "desk",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "—"
+     },
+     {
+      "id": "MMA",
+      "name": "KHABIB",
+      "role_ka": "შერეული ორთაბრძოლები — UFC",
+      "group": "desk",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "დასახლდა: "
+     },
+     {
+      "id": "ESPORTS",
+      "name": "PIXEL",
+      "role_ka": "კიბერსპორტი — CS2/LoL/Dota",
+      "group": "desk",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "—"
+     },
+     {
+      "id": "CRYPTO",
+      "name": "SATOSHI",
+      "role_ka": "დიდი კრიპტო — BTC/ETH/SOL, SMA50 ფილტრი",
+      "group": "desk",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "BTC 46352 < MA20 56911 (-18.6%), < SMA50 68442 → no buy, hold 0 lots; ETH 1448 (MA20 1624, SMA50 1971), SOL 60.34 (SMA50 82.49) → no alts (BTC gate closed)"
+     },
+     {
+      "id": "NEWTOKENS",
+      "name": "SCOUT",
+      "role_ka": "ახალი ტოკენები — უსაფრთხოება",
+      "group": "desk",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "687 scanned, 71 passed safety (daily rule: BTC gate closed, first token scan today); buying needs BTC>MA20 → gate closed (and FULL STOP: no buys) → 0 bought (no X check needed)"
+     },
+     {
+      "id": "EQUITIES",
+      "name": "BUFFETT",
+      "role_ka": "აშშ აქციები და ETF-ები",
+      "group": "desk",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "აშშ ბაზარი ღიაა (ორშაბათი, სესია 18:30-დან თბილისით; Yahoo მიმდინარე ფასი: SPY 723.03, AAPL 350.36, KO 96.61, V 436.11); 3 პოზიცია Yahoo-ს ფასით; stop არა, TP არა; ტესტირებული შესვლის წესი არ არის → 0 ახალი ყიდვა"
+     },
+     {
+      "id": "POLYMARKET",
+      "name": "ORACLE",
+      "role_ka": "პროგნოზების ბაზარი",
+      "group": "desk",
+      "proposals": 4,
+      "approved": 0,
+      "blocked": 0,
+      "note": "L007: unmapped 123, no strict 125, matched 220; PM PASS 4; TB1 pass 2; MISMATCH none; halving OFF (owner 2026-10-28)"
+     },
+     {
+      "id": "MACRO",
+      "name": "KEYNES",
+      "role_ka": "CPI/Fed/განაკვეთების კალენდარი",
+      "group": "desk",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "ორშაბათი 7 დეკემბერი (MID) — აშშ ბირჟები ღიაა; მაკრო: BTC ~$46K (შაბათს ~$40.9K, 2024 წლის იანვრის შემდეგ ყველაზე დაბალი), BTC ETF-ებიდან გასულ კვირას −$1.8B გადინება; Fed-ის განაკვეთის გადაწყვეტილება 9 დეკემბერს (ოთხშაბათი, ~23:00 თბილისით); სრული გაჩერება → ახალი ფსონი/ყიდვა არა → 0"
+     }
+    ]
+   },
+   "news_check": [
+    {
+     "candidate": "301572",
+     "event": "Indiana Hoosiers @ Iowa Hawkeyes",
+     "sel": "Iowa Hawkeyes",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Iowa Hawkeyes @1.82: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "espn401873110",
+     "event": "Atlanta Falcons @ Cleveland Browns",
+     "sel": "Atlanta Falcons",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Atlanta Falcons @2.63: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "pm:lal-lev-ala-2026-12-12-lev",
+     "event": "Deportivo Alaves @ Levante",
+     "sel": "Levante",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Levante @2.703: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "pm:bun-hsv-s04-2026-12-11-hsv",
+     "event": "Schalke 04 @ Hamburger SV",
+     "sel": "Hamburger SV",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Hamburger SV @2.381: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "299721",
+     "event": "Houston Christian Huskies @ Southeastern Louisiana Lions",
+     "sel": "Southeastern Louisiana Lions",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Southeastern Louisiana Lions @2.25: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "310324",
+     "event": "Iowa Hawkeyes @ Tennessee Volunteers",
+     "sel": "Iowa Hawkeyes",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Iowa Hawkeyes @2.85: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "espn401882771",
+     "event": "Alavés @ Levante",
+     "sel": "Levante",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Levante @2.55: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "pm:itsb-cat-ent-2026-12-09-cat",
+     "event": "Virtus Entella @ Catanzaro",
+     "sel": "Catanzaro",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Catanzaro @2.326: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "espn401896709",
+     "event": "Panathinaikos @ PAOK",
+     "sel": "PAOK",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "PAOK @2.8: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "pm:elc-pne-por-2026-12-09-por",
+     "event": "Portsmouth @ Preston North End",
+     "sel": "Portsmouth",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Portsmouth @2.564: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    }
+   ],
+   "token_scan": {
+    "stats": {
+     "src_dexscreener_tokens": 53,
+     "gt_pages_ok": 40,
+     "src_gt_pools": 800,
+     "gt_pages_failed": 0,
+     "gt_429_events": 0,
+     "gt_fetch_seconds": 86,
+     "tokens_fetch_failed": 0,
+     "tokens_fetch_failed_detail": [],
+     "tokens_unique": 687,
+     "tokens_pairs_fetch_failed": 0,
+     "tokens_with_pairs": 685,
+     "chain_solana": 189,
+     "chain_robinhood": 4,
+     "chain_elysium": 6,
+     "chain_ethereum": 138,
+     "chain_bsc": 179,
+     "chain_base": 169,
+     "gate_liquidity": 351,
+     "gate_too_new": 106,
+     "gate_pass": 110,
+     "gate_thin_liq_fdv": 93,
+     "gate_low_activity": 22,
+     "gate_rug_dump": 1,
+     "gate_pump": 2,
+     "safety_pass": 71,
+     "safety_fail": 30,
+     "safety_unverified": 9
+    },
+    "passed_n": 71,
+    "shortlist": [],
+    "bought": [],
+    "why_none": "BTC < MA20 → token buying gate closed (PLAYBOOK/addendum)"
+   },
+   "analysis": "Settled 5 final(s): B756 lost -1.0, B762 won +4.68, B767 lost -1.66, B777 lost -2.5, B783 lost -2.03 (P/L -2.51). Not final → left open for the hourly refresh: none. LEDGER: DK closes 5/5; Football n=172 mean CLV -5.26%; Polymarket n=294 mean -2.34% (halving OFF by owner order 2026-10-28; tracked only). DOC: 4 post-mortems. Scan 52261 options → with_model 787 → PASS 9+PM 4 → 10 after dedup/caps (prior_veto 0); SHERLOCK/TITAN: 0 blocked, 0 shrunk → 0 bets. NO BUY: BTC 46352 < MA20 56911 (below SMA50 68442) → trend gate closed; hold existing crypto lots (stops not hit); crypto $0.00; tokens: BTC gate closed → 0 bought; stocks: US market open (Monday; Yahoo live price), SL none / TP none; no tested equity entry; no tested entry rule → 0 new buys. Drawdown stop: bank $392.32 → budget 0, no new bets/buys this cycle.",
+   "plan": "MID 2026-12-07 (დღის ერთადერთი ციკლი, ორშაბათი ~18:50): Strategy v2 ჩართულია (კოეფ. ≤2.99, მოდელის EV ≤12%, NBA მხოლოდ ჩრდილში, NEWS shrink → block). ბანკი $392.32 ≤ $400 → სრული გაჩერება: ახალი ფსონი/ყიდვა არა (SL/TP გასვლები დაშვებულია); სრული გაჩერება რჩება, სანამ ბანკი $400-ს ზემოთ არ ავა ღია ფსონების დასახლებით. დასახლება მხოლოდ რეალური საბოლოო შედეგით; B294 გადადებული (ღია, standing skip); BTC gate დახურული (BTC < MA20/SMA50); AAPL/KO/V-ს სტოპი/TP მოქმედებს, დღეს არცერთი არ შეხებია (MSFT 21.11 და UNH 18.11 სტოპით გავიდა); ახალი ტოკენების სკანი დღეში ერთხელ; Football/Polymarket/NBA ცალკე იზომება.",
+   "strategy_v2": {
+    "enabled": true,
+    "lm_use_v2_filter": false,
+    "rules": "odds<=2.99, EV<=12%, NBA shadow-only, NEWS shrink->block",
+    "news_shrink_blocked": [],
+    "scan_v2_rejects": {
+     "gate_V2_odds>2.99": 3,
+     "pm_gate_V2_odds>2.99": 6
+    },
+    "nba_shadow_logged": 0,
+    "nba_shadow_clean": 0
+   },
+   "drawdown_brake": {
+    "deposits": 500.0,
+    "threshold": 450.0,
+    "stop_threshold": 400.0,
+    "bank": 392.32,
+    "vs_deposits_pct": -21.54,
+    "mode": "stop",
+    "triggered": true,
+    "learning_mode": false,
+    "learning_mode_enabled": true,
+    "effect": "FULL STOP (<= -20% vs deposits): budget=0, no new bets/buys; SL/TP exits still allowed",
+    "placed_learning_bets": 0,
+    "skipped_by_brake": [
+     "301572",
+     "espn401873110",
+     "pm:lal-lev-ala-2026-12-12-lev",
+     "pm:bun-hsv-s04-2026-12-11-hsv",
+     "299721",
+     "310324",
+     "espn401882771",
+     "pm:itsb-cat-ent-2026-12-09-cat",
+     "espn401896709",
+     "pm:elc-pne-por-2026-12-09-por"
+    ]
+   },
+   "settle_note": "ESPN/gamma finals: 5 settled 1W/4L -2.51 — B756 Palermo lost (Hellas Verona 2, Palermo 2); B762 Arizona Cardinals won (Arizona Cardinals 39, Philadelphia Eagles 38); B767 Gil Vicente lost (Estrela 1, Gil Vicente 0); B777 Everton lost (Everton 2, Fulham 2); B783 Sandefjord lost (Hamarkameratene 3, Sandefjord 3). Left open (not final / B294 postponed): none.",
+   "closed_at": "2026-12-07 18:47 (Tbilisi)"
   }
  ],
  "calibration": {
@@ -198120,21 +199547,21 @@
   }
  ],
  "last_prices": {
-  "BTC": 46691,
+  "BTC": 46352,
   "NEAR": 5.11,
   "AVAX": 10.17,
-  "SPY": 728.08,
+  "SPY": 723.03,
   "META": 615.42,
-  "AAPL": 345.87,
+  "AAPL": 350.36,
   "NVDA": 188.42,
   "AMZN": 261.66,
   "TSLA": 361.1,
   "GOOGL": 288.15,
   "QQQ": 659.27,
   "XLV": 188.33,
-  "MSFT": 450.0,
+  "MSFT": 458.02,
   "PLTR": 161.34,
-  "V": 430.97,
+  "V": 436.11,
   "BRK-B": 575.25,
   "ETH": 2090.87,
   "SOL": 85.3,
@@ -198145,11 +199572,11 @@
   "JPM": 336.69,
   "JNJ": 275.62,
   "BAC": 49.81,
-  "UNH": 362.16,
+  "UNH": 361.35,
   "COST": 1066.18,
   "XOM": 164.73,
   "CRM": 214.94,
-  "KO": 95.72,
+  "KO": 96.61,
   "NFLX": 63.64,
   "WMT": 125.66,
   "INTC": 98.12,
@@ -198178,8 +199605,8 @@
   "AAVE": 155.68,
   "MNT": 0.527943,
   "XLF": 57.41,
-  "BTC_MA20": 57850.74,
-  "BTC_MA50": 69160.15,
+  "BTC_MA20": 56910.86,
+  "BTC_MA50": 68441.6,
   "_meta": {
    "BTC_MA20": 83841.32,
    "BTC_MA50": 81178.76,
@@ -198198,20 +199625,20 @@
  },
  "plan": "PM გეგმა (2026-10-16 00:07 (Tbilisi)): ღია ფსონები 73; ქეში $231.17. ევროპის 23:00 მატჩები (B037, B061, B081, B111) — სეტლი შემდეგ refresh-ზე რეალური FT-ით. ღია ფსონების 35% ქეპი თითქმის სავსეა → ახალი ფსონები მხოლოდ სეტლის შემდეგ. ტოკენები/ალტები მხოლოდ BTC>MA20. Fed/CPI რისკი — B066 მონიტორინგი.",
  "overall_report": {
-  "time": "2026-12-06 19:44 (Tbilisi)",
-  "total_value": 394.47,
+  "time": "2026-12-07 18:47 (Tbilisi)",
+  "total_value": 392.32,
   "deposits_usd": 500,
-  "vs_deposits_usd": -105.53,
-  "vs_deposits_pct": -21.11,
-  "btc_bench": 283.34,
-  "vs_btc_usd": 111.13,
+  "vs_deposits_usd": -107.68,
+  "vs_deposits_pct": -21.54,
+  "btc_bench": 281.29,
+  "vs_btc_usd": 111.03,
   "bets": {
-   "n": 772,
-   "wins": 288,
-   "losses": 484,
-   "open": 12,
-   "pl_usd": -99.29,
-   "roi_pct": -6.7
+   "n": 777,
+   "wins": 289,
+   "losses": 488,
+   "open": 7,
+   "pl_usd": -101.8,
+   "roi_pct": -6.8
   },
   "by_sport": {
    "NHL": {
@@ -198236,11 +199663,11 @@
     "roi_pct": -100.0
    },
    "Football": {
-    "n": 201,
+    "n": 202,
     "wins": 69,
-    "losses": 132,
-    "pl_usd": 9.92,
-    "roi_pct": 3.2
+    "losses": 133,
+    "pl_usd": 8.92,
+    "roi_pct": 2.9
    },
    "NCAAF": {
     "n": 86,
@@ -198257,18 +199684,18 @@
     "roi_pct": -39.1
    },
    "Polymarket": {
-    "n": 303,
+    "n": 306,
     "wins": 104,
-    "losses": 199,
-    "pl_usd": -36.07,
-    "roi_pct": -6.9
+    "losses": 202,
+    "pl_usd": -42.26,
+    "roi_pct": -8.0
    },
    "NFL": {
-    "n": 29,
-    "wins": 16,
+    "n": 30,
+    "wins": 17,
     "losses": 13,
-    "pl_usd": 18.21,
-    "roi_pct": 25.6
+    "pl_usd": 22.89,
+    "roi_pct": 31.1
    },
    "Basketball": {
     "n": 3,
@@ -198301,21 +199728,21 @@
   },
   "stocks": {
    "open_n": 3,
-   "value_usd": 31.32,
-   "unrealized_usd": 1.32,
+   "value_usd": 31.69,
+   "unrealized_usd": 1.69,
    "realized_usd": -2.26,
-   "total_pl_usd": -0.93
+   "total_pl_usd": -0.57
   },
-  "cash_usd": 344.3472,
-  "scanned": 53125,
-  "open_bets_usd": 18.8,
+  "cash_usd": 351.5222,
+  "scanned": 52261,
+  "open_bets_usd": 9.11,
   "desk_stats": {
    "FOOTBALL": {
-    "n": 201,
+    "n": 202,
     "wins": 69,
-    "losses": 132,
-    "pl_usd": 9.92,
-    "roi_pct": 3.2
+    "losses": 133,
+    "pl_usd": 8.92,
+    "roi_pct": 2.9
    },
    "BASKETBALL": {
     "n": 55,
@@ -198325,11 +199752,11 @@
     "roi_pct": -36.3
    },
    "US SPORTS": {
-    "n": 196,
-    "wins": 91,
+    "n": 197,
+    "wins": 92,
     "losses": 105,
-    "pl_usd": -13.56,
-    "roi_pct": -2.8
+    "pl_usd": -8.88,
+    "roi_pct": -1.9
    },
    "TENNIS": {
     "n": 1,
@@ -198353,11 +199780,11 @@
     "roi_pct": null
    },
    "POLYMARKET": {
-    "n": 303,
+    "n": 306,
     "wins": 104,
-    "losses": 199,
-    "pl_usd": -36.07,
-    "roi_pct": -6.9
+    "losses": 202,
+    "pl_usd": -42.26,
+    "roi_pct": -8.0
    },
    "CRYPTO MAJORS": {
     "n": 5,
@@ -198396,7 +199823,7 @@
    "nba_shadow_pl": 17.82
   }
  },
- "last_refresh": "2026-12-06 19:44 (Tbilisi)",
+ "last_refresh": "2026-12-07 18:47 (Tbilisi)",
  "deposits": [
   {
    "date": "2026-10-14 22:30",
@@ -199649,7 +201076,7 @@
   ]
  },
  "timing": {
-  "updated": "2026-12-06 19:44 (Tbilisi)",
+  "updated": "2026-12-07 18:47 (Tbilisi)",
   "note": "early=taken price beat close (CLV>0). lean needs n>=10. Missing open/close = not recorded, never estimated.",
   "by_sport": {
    "NHL": {
@@ -199680,12 +201107,12 @@
     "lean": null
    },
    "Football": {
-    "n": 171,
-    "early_better": 79,
+    "n": 172,
+    "early_better": 80,
     "late_better": 75,
     "equal": 17,
-    "avg_clv_pct": 0.36,
-    "no_close": 36,
+    "avg_clv_pct": 0.37,
+    "no_close": 35,
     "lean": "early"
    },
    "NCAAF": {
@@ -199707,21 +201134,21 @@
     "lean": "early"
    },
    "Polymarket": {
-    "n": 291,
-    "early_better": 173,
+    "n": 294,
+    "early_better": 176,
     "late_better": 115,
     "equal": 3,
-    "avg_clv_pct": 3.37,
-    "no_close": 17,
+    "avg_clv_pct": 3.48,
+    "no_close": 14,
     "lean": "early"
    },
    "NFL": {
-    "n": 29,
-    "early_better": 18,
+    "n": 30,
+    "early_better": 19,
     "late_better": 10,
     "equal": 1,
-    "avg_clv_pct": 6.11,
-    "no_close": 1,
+    "avg_clv_pct": 6.1,
+    "no_close": 0,
     "lean": "early"
    },
    "Basketball": {
@@ -208941,6 +210368,66 @@
     "better": null
    },
    {
+    "id": "B756",
+    "sport": "Football",
+    "event": "Palermo @ Hellas Verona",
+    "open": null,
+    "taken": 2.85,
+    "taken_time": "2026-11-30 18:46 (Tbilisi)",
+    "close": 2.8,
+    "close_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/summary?event=401899516",
+    "clv_pct": 1.79,
+    "better": "early"
+   },
+   {
+    "id": "B762",
+    "sport": "NFL",
+    "event": "Philadelphia Eagles @ Arizona Cardinals",
+    "open": null,
+    "taken": 2.87,
+    "taken_time": "2026-12-01 18:47 (Tbilisi)",
+    "close": 2.71,
+    "close_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873104",
+    "clv_pct": 5.9,
+    "better": "early"
+   },
+   {
+    "id": "B767",
+    "sport": "Polymarket",
+    "event": "Gil Vicente @ Estrela",
+    "open": null,
+    "taken": 2.703,
+    "taken_time": "2026-12-01 18:47 (Tbilisi)",
+    "close": 2.3,
+    "close_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885383",
+    "clv_pct": 17.52,
+    "better": "early"
+   },
+   {
+    "id": "B777",
+    "sport": "Polymarket",
+    "event": "Fulham @ Everton",
+    "open": null,
+    "taken": 2.439,
+    "taken_time": "2026-12-03 18:45 (Tbilisi)",
+    "close": 2.25,
+    "close_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879212",
+    "clv_pct": 8.4,
+    "better": "early"
+   },
+   {
+    "id": "B783",
+    "sport": "Polymarket",
+    "event": "Sandefjord @ Hamarkameratene",
+    "open": null,
+    "taken": 2.778,
+    "taken_time": "2026-12-03 18:45 (Tbilisi)",
+    "close": 2.4,
+    "close_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/nor.1/summary?event=401843505",
+    "clv_pct": 15.75,
+    "better": "early"
+   },
+   {
     "id": "B077",
     "sport": "Polymarket",
     "event": "Will Marine Le Pen win the 2027 French presidential election?",
@@ -208974,17 +210461,6 @@
     "better": null
    },
    {
-    "id": "B756",
-    "sport": "Football",
-    "event": "Palermo @ Hellas Verona",
-    "open": null,
-    "taken": 2.85,
-    "taken_time": "2026-11-30 18:46 (Tbilisi)",
-    "close": null,
-    "close_source": null,
-    "better": null
-   },
-   {
     "id": "B759",
     "sport": "Football",
     "event": "Lille @ VfB Stuttgart",
@@ -209007,45 +210483,12 @@
     "better": null
    },
    {
-    "id": "B762",
-    "sport": "NFL",
-    "event": "Philadelphia Eagles @ Arizona Cardinals",
-    "open": null,
-    "taken": 2.87,
-    "taken_time": "2026-12-01 18:47 (Tbilisi)",
-    "close": null,
-    "close_source": null,
-    "better": null
-   },
-   {
     "id": "B764",
     "sport": "Football",
     "event": "Venezia @ Cagliari",
     "open": null,
     "taken": 2.6,
     "taken_time": "2026-12-01 18:47 (Tbilisi)",
-    "close": null,
-    "close_source": null,
-    "better": null
-   },
-   {
-    "id": "B767",
-    "sport": "Polymarket",
-    "event": "Gil Vicente @ Estrela",
-    "open": null,
-    "taken": 2.703,
-    "taken_time": "2026-12-01 18:47 (Tbilisi)",
-    "close": null,
-    "close_source": null,
-    "better": null
-   },
-   {
-    "id": "B777",
-    "sport": "Polymarket",
-    "event": "Fulham @ Everton",
-    "open": null,
-    "taken": 2.439,
-    "taken_time": "2026-12-03 18:45 (Tbilisi)",
     "close": null,
     "close_source": null,
     "better": null
@@ -209060,17 +210503,6 @@
     "close": null,
     "close_source": null,
     "better": null
-   },
-   {
-    "id": "B783",
-    "sport": "Polymarket",
-    "event": "Sandefjord @ Hamarkameratene",
-    "open": null,
-    "taken": 2.778,
-    "taken_time": "2026-12-03 18:45 (Tbilisi)",
-    "close": null,
-    "close_source": null,
-    "better": null
    }
   ]
  },
@@ -209081,19 +210513,19 @@
  ],
  "ledger_clv_by_sport": {
   "Football": {
-   "n": 171,
+   "n": 172,
    "mean_clv_pct": -5.26
   },
   "Polymarket": {
-   "n": 291,
-   "mean_clv_pct": -2.44
+   "n": 294,
+   "mean_clv_pct": -2.34
   },
   "NCAAF": {
    "n": 81,
    "mean_clv_pct": 0.63
   },
   "NFL": {
-   "n": 29,
+   "n": 30,
    "mean_clv_pct": 1.77
   },
   "MLB": {
@@ -209114,7 +210546,7 @@
   }
  },
  "v2_shadow_summary": {
-  "updated": "2026-12-06 18:43 (Tbilisi)",
+  "updated": "2026-12-07 18:40 (Tbilisi)",
   "n_logged": 17,
   "n_settled": 17,
   "wins": 9,
