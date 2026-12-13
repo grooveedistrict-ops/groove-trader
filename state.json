@@ -69,68 +69,6 @@
    "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.2/summary?event=401878541",
    "reasoning": "scan PASS EV=8.44% models=['FTS', 'EloFD']; scan stake $1.75 (raw 2.33; A4/LEDGER applied in scan.py); NEWS clear → TITAN APPROVED at $1.75",
    "scan_id": "espn401878541"
-  },
-  {
-   "id": "B764",
-   "sport": "Football",
-   "league": "seriea",
-   "event": "Venezia @ Cagliari",
-   "kickoff": "2026-12-12 18:00",
-   "selection": "Cagliari",
-   "odds": 2.6,
-   "book": "Action Network real book id75",
-   "p": 0.4128,
-   "implied_pct": 38.5,
-   "edge_pct": 7.33,
-   "stake": 1.15,
-   "status": "open",
-   "opened_at": "2026-12-01 18:47 (Tbilisi)",
-   "odds_time": "2026-12-01 18:47 (Tbilisi)",
-   "model_inputs": {
-    "models": {
-     "EloFD": 0.4497
-    },
-    "mkt": 0.3759,
-    "nbooks": 4,
-    "blend_p": 0.4128,
-    "elo_only": true
-   },
-   "odds_source_url": "https://api.actionnetwork.com/web/v2/scoreboard/soccer (scan/2026-12-01_1839 id=297205)",
-   "reasoning": "scan PASS EV=7.33% models=['EloFD']; scan stake $2.29 (raw 2.29; A4/LEDGER applied in scan.py); LEARNING MODE (bank $400.44 ≤ -10% vs $500): half stake → $1.15; NEWS clear → TITAN APPROVED at $1.15",
-   "scan_id": "297205",
-   "learning_mode": true,
-   "elo_only": true
-  },
-  {
-   "id": "B779",
-   "sport": "Football",
-   "league": "seriea",
-   "event": "Sassuolo @ Lecce",
-   "kickoff": "2026-12-12 21:00",
-   "selection": "Lecce",
-   "odds": 2.95,
-   "book": "Action Network real book id75",
-   "p": 0.3671,
-   "implied_pct": 33.9,
-   "edge_pct": 8.29,
-   "stake": 1.06,
-   "status": "open",
-   "opened_at": "2026-12-03 18:45 (Tbilisi)",
-   "odds_time": "2026-12-03 18:45 (Tbilisi)",
-   "model_inputs": {
-    "models": {
-     "EloFD": 0.3875
-    },
-    "mkt": 0.3467,
-    "nbooks": 4,
-    "blend_p": 0.3671,
-    "elo_only": true
-   },
-   "odds_source_url": "https://api.actionnetwork.com/web/v2/scoreboard/soccer (scan/2026-12-03_1838 id=297200)",
-   "reasoning": "scan PASS EV=8.29% models=['EloFD']; scan stake $2.13 (raw 2.13; A4/LEDGER applied in scan.py); LEARNING MODE (bank $400.15 ≤ -10% vs $500): half stake → $1.06; NEWS clear → TITAN APPROVED at $1.06",
-   "scan_id": "297200",
-   "learning_mode": true,
-   "elo_only": true
   }
  ],
  "settled_bets": [
@@ -39080,6 +39018,108 @@
    "settle_source": "Polymarket gamma API slug netanyahu-out-before-2027-684-719-226-657 (alias of netanyahu-out-by-end-of-2026, recorded in clv_mark_am1015): closed=True, umaResolutionStatus resolved, outcomePrices Yes=1/No=0",
    "closing_odds": null,
    "clv_pct": null
+  },
+  {
+   "id": "B764",
+   "sport": "Football",
+   "league": "seriea",
+   "event": "Venezia @ Cagliari",
+   "kickoff": "2026-12-12 18:00",
+   "selection": "Cagliari",
+   "odds": 2.6,
+   "book": "Action Network real book id75",
+   "p": 0.4128,
+   "implied_pct": 38.5,
+   "edge_pct": 7.33,
+   "stake": 1.15,
+   "status": "settled",
+   "opened_at": "2026-12-01 18:47 (Tbilisi)",
+   "odds_time": "2026-12-01 18:47 (Tbilisi)",
+   "model_inputs": {
+    "models": {
+     "EloFD": 0.4497
+    },
+    "mkt": 0.3759,
+    "nbooks": 4,
+    "blend_p": 0.4128,
+    "elo_only": true
+   },
+   "odds_source_url": "https://api.actionnetwork.com/web/v2/scoreboard/soccer (scan/2026-12-01_1839 id=297205)",
+   "reasoning": "scan PASS EV=7.33% models=['EloFD']; scan stake $2.29 (raw 2.29; A4/LEDGER applied in scan.py); LEARNING MODE (bank $400.44 ≤ -10% vs $500): half stake → $1.15; NEWS clear → TITAN APPROVED at $1.15",
+   "scan_id": "297205",
+   "learning_mode": true,
+   "elo_only": true,
+   "result": "lost",
+   "pl_usd": -1.15,
+   "settled_at": "2026-12-13 18:42 (Tbilisi)",
+   "final_score": "Cagliari 0, Venezia 0 (FT)",
+   "score": "Cagliari 0, Venezia 0 (FT)",
+   "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874820",
+   "settle_source": "ESPN ita.1 event 401874820 STATUS_FULL_TIME, draw",
+   "closing_odds": 2.85,
+   "closing_fair_odds": 3.0744,
+   "clv_pct": -15.43,
+   "closing_book": "DraftKings (ESPN pickcenter) {'home': '+185', 'away': '+150', 'draw': '+205'}",
+   "closing_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874820",
+   "closing_note": "DraftKings close via ESPN pickcenter {'home': '+185', 'away': '+150', 'draw': '+205'}; no-vig fair 3.0744; recorded MID 2026-12-13 18:42 (Tbilisi)",
+   "postmortem": {
+    "time": "2026-12-13 18:42 (Tbilisi)",
+    "cause": "price+variance",
+    "clv_sign": "−",
+    "note": "CLV -15.43% (2.6 vs DraftKings no-vig close 3.0744); final Cagliari 0, Venezia 0 (FT). Market moved against us before kick-off (price), then lost — no rule break.",
+    "lesson": null
+   }
+  },
+  {
+   "id": "B779",
+   "sport": "Football",
+   "league": "seriea",
+   "event": "Sassuolo @ Lecce",
+   "kickoff": "2026-12-12 21:00",
+   "selection": "Lecce",
+   "odds": 2.95,
+   "book": "Action Network real book id75",
+   "p": 0.3671,
+   "implied_pct": 33.9,
+   "edge_pct": 8.29,
+   "stake": 1.06,
+   "status": "settled",
+   "opened_at": "2026-12-03 18:45 (Tbilisi)",
+   "odds_time": "2026-12-03 18:45 (Tbilisi)",
+   "model_inputs": {
+    "models": {
+     "EloFD": 0.3875
+    },
+    "mkt": 0.3467,
+    "nbooks": 4,
+    "blend_p": 0.3671,
+    "elo_only": true
+   },
+   "odds_source_url": "https://api.actionnetwork.com/web/v2/scoreboard/soccer (scan/2026-12-03_1838 id=297200)",
+   "reasoning": "scan PASS EV=8.29% models=['EloFD']; scan stake $2.13 (raw 2.13; A4/LEDGER applied in scan.py); LEARNING MODE (bank $400.15 ≤ -10% vs $500): half stake → $1.06; NEWS clear → TITAN APPROVED at $1.06",
+   "scan_id": "297200",
+   "learning_mode": true,
+   "elo_only": true,
+   "result": "lost",
+   "pl_usd": -1.06,
+   "settled_at": "2026-12-13 18:42 (Tbilisi)",
+   "final_score": "Lecce 0, Sassuolo 1 (FT)",
+   "score": "Lecce 0, Sassuolo 1 (FT)",
+   "result_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874982",
+   "settle_source": "ESPN ita.1 event 401874982 STATUS_FULL_TIME, Sassuolo winner",
+   "closing_odds": 2.6,
+   "closing_fair_odds": 2.8254,
+   "clv_pct": 4.41,
+   "closing_book": "DraftKings (ESPN pickcenter) {'home': '+160', 'away': '+160', 'draw': '+215'}",
+   "closing_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874982",
+   "closing_note": "DraftKings close via ESPN pickcenter {'home': '+160', 'away': '+160', 'draw': '+215'}; no-vig fair 2.8254; recorded MID 2026-12-13 18:42 (Tbilisi)",
+   "postmortem": {
+    "time": "2026-12-13 18:42 (Tbilisi)",
+    "cause": "variance",
+    "clv_sign": "+",
+    "note": "CLV +4.41% (2.95 vs DraftKings no-vig close 2.8254); final Lecce 0, Sassuolo 1 (FT). Price beat the close — loss is variance.",
+    "lesson": null
+   }
   }
  ],
  "positions": [
@@ -40654,6 +40694,14 @@
    "total_value": 393.07,
    "cash": 356.9672,
    "btc_bench": 291.87
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "MID",
+   "time": "2026-12-13 18:52 (Tbilisi)",
+   "total_value": 390.86,
+   "cash": 356.9672,
+   "btc_bench": 290.74
   }
  ],
  "benchmarks_start": {
@@ -207214,6 +207262,1899 @@
    },
    "settle_note": "ESPN/gamma finals: 0 settled 0W/0L +0.0 — . Left open (not final / B294 postponed): B764.",
    "closed_at": "2026-12-12 18:45 (Tbilisi)"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "MID",
+   "time": "2026-12-13 18:42 (Tbilisi)",
+   "status": "complete",
+   "note": "DRAWDOWN FULL STOP (bank $390.86, mode stop) → 0 new bets/buys (24 scan-PASS candidates skipped, per-candidate X/NEWS check not run since no bet was possible; light X context checks run). MID: 0 new bets (scan 24 PASS), TITAN blocked 0, shrunk 0, settled 2 (-2.21), ledger 2, post-mortems 2, no new lessons (2 losses post-mortemed: B764 price+variance CLV −15.43%, B779 variance CLV +4.41%), halving OFF (owner), BTC no buy (<MA20/SMA50), stocks: SL none / TP none, 0 new buys (no tested entry rule), tokens 0 bought (gate closed); Post-unhalve tracking (bets ≥2026-10-28 02:44): Football 29W/44L +19.13, Polymarket 55W/105L -20.06, NBA 8W/22L -28.25",
+   "ledger": [
+    {
+     "id": "B764",
+     "odds": 2.6,
+     "close": 2.85,
+     "fair": 3.0744,
+     "clv_pct": -15.43,
+     "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874820"
+    },
+    {
+     "id": "B779",
+     "odds": 2.95,
+     "close": 2.6,
+     "fair": 2.8254,
+     "clv_pct": 4.41,
+     "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874982"
+    }
+   ],
+   "postmortem": [
+    {
+     "id": "B764",
+     "cause": "price+variance",
+     "clv_pct": -15.43,
+     "note": "CLV -15.43% (2.6 vs DraftKings no-vig close 3.0744); final Cagliari 0, Venezia 0 (FT). Market moved against us before kick-off (price), then lost — no rule break.",
+     "lesson": null
+    },
+    {
+     "id": "B779",
+     "cause": "variance",
+     "clv_pct": 4.41,
+     "note": "CLV +4.41% (2.95 vs DraftKings no-vig close 2.8254); final Lecce 0, Sassuolo 1 (FT). Price beat the close — loss is variance.",
+     "lesson": null
+    }
+   ],
+   "not_final_left_open": [],
+   "research": {
+    "settled": [
+     {
+      "id": "B764",
+      "event": "Venezia @ Cagliari",
+      "sel": "Cagliari",
+      "odds": 2.6,
+      "stake": 1.15,
+      "result": "lost",
+      "pl_usd": -1.15,
+      "score": "Cagliari 0, Venezia 0",
+      "sport": "Football"
+     },
+     {
+      "id": "B779",
+      "event": "Sassuolo @ Lecce",
+      "sel": "Lecce",
+      "odds": 2.95,
+      "stake": 1.06,
+      "result": "lost",
+      "pl_usd": -1.06,
+      "score": "Lecce 0, Sassuolo 1",
+      "sport": "Football"
+     }
+    ],
+    "note": "MID paper cycle 2026-12-13 (only cycle of the day; Sunday)",
+    "x_context": [
+     {
+      "type": "crypto",
+      "text": "BTC ~$47.9–48.2K; week closed ~+10%, ending a 9-week red-candle streak (−46% from $86.5K); US spot BTC ETFs +$571.3M net for Dec 7–11 (first inflow week after ~7 weeks of outflows, FBTC ~+$606M); Fear & Greed <10 for a record 10 straight days; whales +125K BTC this month; resistance $49–51K",
+      "source": "https://x.com/i/trending/2132109655921111429 ; https://x.com/i/trending/2132109655933686149 ; https://x.com/i/trending/2131956840703361303",
+      "time": "2026-12-13 18:45 (Tbilisi)"
+     },
+     {
+      "type": "politics",
+      "text": "B077 (Le Pen wins 2027, Yes) context: Le Pen leads first-round polls at ~32–33%; David Lisnard (Nouvelle Énergie) surging to 14–23% in Elabe/Ifop scenarios and nearing Le Pen in some runoffs; Greens voted (67%) to back Mélenchon. Polymarket Yes 0.4315, market open. Context only — bet already open.",
+      "source": "https://x.com/i/trending/2131988844593516819 ; https://x.com/i/trending/2132088098280648861",
+      "time": "2026-12-13 18:45 (Tbilisi)"
+     }
+    ],
+    "btc_hold": "NO BUY: BTC 47910 < MA20 53005 (below SMA50 64361) → trend gate closed; hold existing crypto lots (stops not hit); crypto $0.00",
+    "btc": 47910,
+    "btc_ma20": 53004.79,
+    "btc_ma50": 64361.46,
+    "tokens_passed": 28,
+    "tokens_bought": 0,
+    "new_bet_ids": [],
+    "stocks": [],
+    "crypto": [],
+    "token_review": [],
+    "titan_blocked": 0,
+    "titan_shrunk": 0,
+    "nova_approved": 0,
+    "x_calls": 2,
+    "stops_hit": [],
+    "tp_hit": [],
+    "pm_mismatch": [],
+    "closed_trades": []
+   },
+   "funnel": {
+    "stamp": "2026-12-13_1843",
+    "time": "2026-12-13 18:43 (Tbilisi)",
+    "dry_run": false,
+    "fetch_s": 572,
+    "funnel": {
+     "options_AN": 9370,
+     "events_AN": 743,
+     "events_ESPN": 1204,
+     "options_ESPN": 1075,
+     "elo_countries_accepted": 25,
+     "model_rows_ESPN": 669,
+     "model_rows_DR": 181,
+     "model_rows_FTS": 97,
+     "events_upcoming": 844,
+     "selections_priced": 1839,
+     "drop_too_few_books": 1240,
+     "selections_consensus": 591,
+     "with_model": 567,
+     "with_2plus_model": 216,
+     "with_1_model": 351,
+     "elo_matched_events": 112,
+     "drop_no_model": 24,
+     "drop_nhl_calibration": 8,
+     "gate_ev<3": 461,
+     "gate_PASS": 22,
+     "gate_V2_ev>12": 3,
+     "gate_model_ev<=0": 6,
+     "gate_V2_odds>2.99": 4,
+     "gate_A3_range": 35,
+     "gate_odds>5": 24,
+     "gate_L004_single_model_gap": 9,
+     "gate_TITAN_elo_disagree>10pt": 1,
+     "gate_V2_nba_shadow": 2,
+     "options_Polymarket": 37482,
+     "pm_markets": 18741,
+     "pm_liq1k": 5995,
+     "pm_sports_ml": 1212,
+     "pm_drop_L007_league_unmapped": 161,
+     "pm_drop_L007_no_strict_match": 146,
+     "pm_matched_model": 165,
+     "pm_gate_ev<3": 118,
+     "pm_gate_A3_range": 13,
+     "pm_gate_PASS": 6,
+     "pm_tb1_tagged": 49,
+     "pm_gate_odds>5": 15,
+     "pm_tb1_tagged_pass": 4,
+     "pm_gate_L004_single_model_gap": 1,
+     "pm_gate_model_ev<=0": 5,
+     "pm_gate_V2_odds>2.99": 5,
+     "pm_gate_TITAN_elo_disagree>10pt": 1,
+     "pm_gate_V2_ev>12": 1,
+     "dup_open": 0,
+     "bank_live": 390.86,
+     "bank_stale_overall_report": 393.07,
+     "drop_same_event": 1,
+     "prior_veto": 1,
+     "prior_veto_list_24h": 21,
+     "drop_TITAN_elo_only_over5": 2,
+     "ledger_halve_suppressed": 7,
+     "final_after_caps": 24,
+     "stake_total": 76.44,
+     "budget_caps": 133.8,
+     "v2_nba_shadow": 2,
+     "v2_nba_shadow_clean": 2,
+     "tokens_daily_rule": "BTC gate closed, first token scan today",
+     "tokens_src_dexscreener_tokens": 52,
+     "tokens_gt_pages_ok": 40,
+     "tokens_src_gt_pools": 800,
+     "tokens_gt_pages_failed": 0,
+     "tokens_gt_429_events": 0,
+     "tokens_gt_fetch_seconds": 86,
+     "tokens_tokens_fetch_failed": 0,
+     "tokens_tokens_fetch_failed_detail": [],
+     "tokens_tokens_unique": 701,
+     "tokens_tokens_pairs_fetch_failed": 0,
+     "tokens_tokens_with_pairs": 698,
+     "tokens_chain_solana": 206,
+     "tokens_chain_robinhood": 4,
+     "tokens_chain_ethereum": 154,
+     "tokens_chain_bsc": 180,
+     "tokens_chain_base": 154,
+     "tokens_gate_liquidity": 373,
+     "tokens_gate_pass": 116,
+     "tokens_gate_low_activity": 37,
+     "tokens_gate_thin_liq_fdv": 73,
+     "tokens_gate_too_new": 96,
+     "tokens_gate_pump": 3,
+     "tokens_safety_unverified": 60,
+     "tokens_safety_pass": 28,
+     "tokens_safety_fail": 28,
+     "tokens_passed_safety": 28,
+     "options_scanned_total": 48625
+    },
+    "coverage_events_by_sport": {
+     "ncaab": 433,
+     "nfl": 30,
+     "ncaaf": 42,
+     "nhl": 85,
+     "soccer": 151,
+     "nba": 103
+    },
+    "note": "paper only; TITAN veto still applies after this funnel"
+   },
+   "desk": {
+    "scout": {
+     "scanned": 48625,
+     "candidates": [
+      {
+       "name": "Florida Atlantic Owls",
+       "type": "ncaaf",
+       "score": 61,
+       "why": "EV 11.99% @2.26 models=['ESPN', 'DRatings']"
+      },
+      {
+       "name": "Central Michigan Chippewas",
+       "type": "ncaaf",
+       "score": 60,
+       "why": "EV 10.27% @2.3 models=['ESPN']"
+      },
+      {
+       "name": "Penn State Nittany Lions",
+       "type": "ncaaf",
+       "score": 59,
+       "why": "EV 9.19% @2.3 models=['ESPN']"
+      },
+      {
+       "name": "Miami (OH) RedHawks",
+       "type": "ncaaf",
+       "score": 58,
+       "why": "EV 8.08% @2.2 models=['ESPN']"
+      },
+      {
+       "name": "Baylor Bears",
+       "type": "ncaaf",
+       "score": 57,
+       "why": "EV 7.41% @2.43 models=['ESPN']"
+      },
+      {
+       "name": "Northwestern Wildcats",
+       "type": "ncaaf",
+       "score": 57,
+       "why": "EV 7.2% @1.885 models=['ESPN']"
+      },
+      {
+       "name": "Louisiana Ragin' Cajuns",
+       "type": "ncaaf",
+       "score": 57,
+       "why": "EV 7.08% @2.0 models=['ESPN']"
+      },
+      {
+       "name": "Indianapolis Colts",
+       "type": "nfl",
+       "score": 56,
+       "why": "EV 6.64% @2.17 models=['ESPN']"
+      },
+      {
+       "name": "Denver Broncos",
+       "type": "nfl",
+       "score": 56,
+       "why": "EV 6.03% @1.658 models=['ESPN', 'DRatings']"
+      },
+      {
+       "name": "Tulsa Golden Hurricane",
+       "type": "ncaaf",
+       "score": 55,
+       "why": "EV 5.27% @1.426 models=['ESPN', 'DRatings']"
+      },
+      {
+       "name": "SMU Mustangs",
+       "type": "ncaaf",
+       "score": 58,
+       "why": "EV 8.02% @2.72 models=['ESPN']"
+      },
+      {
+       "name": "Wisconsin Badgers",
+       "type": "ncaaf",
+       "score": 56,
+       "why": "EV 6.13% @2.75 models=['ESPN']"
+      },
+      {
+       "name": "FC Famalicao",
+       "type": "Polymarket",
+       "score": 55,
+       "why": "EV 5.36% @2.778 models=['EloFD', 'DRatings']"
+      },
+      {
+       "name": "Lillestrom",
+       "type": "soccer",
+       "score": 55,
+       "why": "EV 5.19% @2.95 models=['FTS', 'DRatings']"
+      },
+      {
+       "name": "Tulane Green Wave",
+       "type": "ncaaf",
+       "score": 54,
+       "why": "EV 4.29% @2.14 models=['ESPN']"
+      },
+      {
+       "name": "Kashima Antlers",
+       "type": "Polymarket",
+       "score": 55,
+       "why": "EV 5.79% @2.632 models=['EloFD']"
+      },
+      {
+       "name": "Notts County",
+       "type": "soccer",
+       "score": 56,
+       "why": "EV 6.64% @2.95 models=['EloFD']"
+      },
+      {
+       "name": "Minnesota Golden Gophers",
+       "type": "ncaaf",
+       "score": 53,
+       "why": "EV 3.81% @2.42 models=['ESPN']"
+      },
+      {
+       "name": "Middle Tennessee Blue Raider",
+       "type": "ncaaf",
+       "score": 54,
+       "why": "EV 4.0% @2.62 models=['ESPN']"
+      },
+      {
+       "name": "Pittsburgh Panthers",
+       "type": "ncaaf",
+       "score": 53,
+       "why": "EV 3.6% @2.5 models=['ESPN']"
+      },
+      {
+       "name": "Tamworth",
+       "type": "soccer",
+       "score": 54,
+       "why": "EV 4.87% @2.6 models=['EloFD']"
+      },
+      {
+       "name": "Exeter City",
+       "type": "soccer",
+       "score": 54,
+       "why": "EV 4.86% @2.9 models=['EloFD']"
+      },
+      {
+       "name": "Villarreal",
+       "type": "Polymarket",
+       "score": 54,
+       "why": "EV 4.34% @2.439 models=['EloFD']"
+      },
+      {
+       "name": "Iowa Hawkeyes",
+       "type": "ncaaf",
+       "score": 53,
+       "why": "EV 3.05% @2.75 models=['ESPN']"
+      }
+     ],
+     "funnel_summary": {
+      "options_scanned_total": 48625,
+      "with_model": 567,
+      "gate_PASS": 22,
+      "pm_gate_PASS": 6,
+      "dup_open": 0,
+      "prior_veto": 1,
+      "final_after_caps": 24,
+      "pm_tb1_tagged": 49,
+      "pm_tb1_tagged_pass": 4,
+      "tokens_tokens_unique": 701,
+      "tokens_passed_safety": 28,
+      "stake_total": 76.44,
+      "budget_caps": 133.8
+     }
+    },
+    "charts": {
+     "setups": [
+      {
+       "candidate": "BTC",
+       "trend": "down",
+       "entry": 47911.05,
+       "tp": 51743.93,
+       "stop": 45515.5,
+       "support": 43042.39,
+       "resistance": 60510.4,
+       "prices": [
+        59758.92,
+        60374.15,
+        60510.4,
+        59871.67,
+        59331.45,
+        59962.54,
+        59551.73,
+        59632.82,
+        58890.49,
+        52885.58,
+        45365.09,
+        43042.39,
+        46403.46,
+        47418.04,
+        47300.28,
+        50425.16,
+        46899.54,
+        46947.14,
+        47613.85,
+        47911.05
+       ]
+      },
+      {
+       "candidate": "SPY",
+       "trend": "down",
+       "entry": 705.29,
+       "tp": 761.71,
+       "stop": 670.03,
+       "support": 689.81,
+       "resistance": 754.37,
+       "prices": [
+        754.37,
+        739.95,
+        732.44,
+        730.2,
+        715.87,
+        689.81,
+        722.29,
+        718.78,
+        716.7,
+        728.32,
+        732.92,
+        739.05,
+        738.86,
+        739.18,
+        728.08,
+        721.14,
+        724.36,
+        724.75,
+        703.5,
+        705.29
+       ]
+      },
+      {
+       "candidate": "MSFT",
+       "trend": "down",
+       "entry": 439.91,
+       "tp": 475.1,
+       "stop": 417.91,
+       "support": 439.91,
+       "resistance": 523.88,
+       "prices": [
+        523.88,
+        517.99,
+        506.24,
+        508.29,
+        498.3,
+        484.52,
+        492.5,
+        496.13,
+        489.93,
+        492.85,
+        487.2,
+        475.46,
+        476.54,
+        467.11,
+        450.0,
+        458.57,
+        476.88,
+        457.89,
+        441.6,
+        439.91
+       ]
+      },
+      {
+       "candidate": "COST",
+       "trend": "down",
+       "entry": 1048.88,
+       "tp": 1132.79,
+       "stop": 996.44,
+       "support": 1048.88,
+       "resistance": 1113.74,
+       "prices": [
+        1106.21,
+        1113.74,
+        1110.08,
+        1096.62,
+        1093.83,
+        1102.15,
+        1097.91,
+        1091.71,
+        1086.81,
+        1097.81,
+        1079.73,
+        1077.06,
+        1090.29,
+        1095.26,
+        1105.04,
+        1096.73,
+        1085.86,
+        1081.25,
+        1066.32,
+        1048.88
+       ]
+      },
+      {
+       "candidate": "BRK-B",
+       "trend": "down",
+       "entry": 560.72,
+       "tp": 605.58,
+       "stop": 532.68,
+       "support": 560.72,
+       "resistance": 592.94,
+       "prices": [
+        592.94,
+        592.85,
+        586.76,
+        574.62,
+        572.04,
+        570.0,
+        572.36,
+        577.21,
+        579.32,
+        580.79,
+        574.12,
+        573.72,
+        575.96,
+        574.46,
+        581.95,
+        576.28,
+        577.37,
+        571.49,
+        563.55,
+        560.72
+       ]
+      },
+      {
+       "candidate": "XOM",
+       "trend": "down",
+       "entry": 152.54,
+       "tp": 164.74,
+       "stop": 144.91,
+       "support": 152.54,
+       "resistance": 170.59,
+       "prices": [
+        170.59,
+        166.87,
+        167.21,
+        160.58,
+        158.93,
+        159.99,
+        156.9,
+        158.23,
+        158.08,
+        160.18,
+        161.5,
+        162.11,
+        163.06,
+        161.37,
+        162.3,
+        162.15,
+        162.74,
+        163.31,
+        161.01,
+        152.54
+       ]
+      },
+      {
+       "candidate": "CRM",
+       "trend": "down",
+       "entry": 164.55,
+       "tp": 177.71,
+       "stop": 156.32,
+       "support": 164.55,
+       "resistance": 217.84,
+       "prices": [
+        217.84,
+        214.83,
+        194.52,
+        190.4,
+        183.31,
+        180.62,
+        185.46,
+        193.26,
+        197.21,
+        198.21,
+        193.56,
+        194.49,
+        192.37,
+        182.88,
+        180.23,
+        180.21,
+        183.38,
+        174.77,
+        169.42,
+        164.55
+       ]
+      },
+      {
+       "candidate": "LLY",
+       "trend": "down",
+       "entry": 1374.86,
+       "tp": 1484.85,
+       "stop": 1306.12,
+       "support": 1347.11,
+       "resistance": 1443.5,
+       "prices": [
+        1443.5,
+        1431.67,
+        1415.55,
+        1382.75,
+        1351.12,
+        1347.11,
+        1364.6,
+        1407.59,
+        1392.22,
+        1392.38,
+        1394.32,
+        1376.94,
+        1410.55,
+        1390.95,
+        1424.07,
+        1428.54,
+        1424.1,
+        1407.69,
+        1369.98,
+        1374.86
+       ]
+      }
+     ]
+    },
+    "news": {
+     "items": [
+      {
+       "candidate": "Florida Atlantic Owls",
+       "stance": "bullish",
+       "text": "Florida Atlantic Owls @2.26: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Central Michigan Chippewas",
+       "stance": "bullish",
+       "text": "Central Michigan Chippewas @2.3: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Penn State Nittany Lions",
+       "stance": "bullish",
+       "text": "Penn State Nittany Lions @2.3: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Miami (OH) RedHawks",
+       "stance": "bullish",
+       "text": "Miami (OH) RedHawks @2.2: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Baylor Bears",
+       "stance": "bullish",
+       "text": "Baylor Bears @2.43: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Northwestern Wildcats",
+       "stance": "bullish",
+       "text": "Northwestern Wildcats @1.885: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Louisiana Ragin' Cajuns",
+       "stance": "bullish",
+       "text": "Louisiana Ragin' Cajuns @2.0: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Indianapolis Colts",
+       "stance": "bullish",
+       "text": "Indianapolis Colts @2.17: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Denver Broncos",
+       "stance": "bullish",
+       "text": "Denver Broncos @1.658: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Tulsa Golden Hurricane",
+       "stance": "bullish",
+       "text": "Tulsa Golden Hurricane @1.426: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "SMU Mustangs",
+       "stance": "bullish",
+       "text": "SMU Mustangs @2.72: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Wisconsin Badgers",
+       "stance": "bullish",
+       "text": "Wisconsin Badgers @2.75: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "FC Famalicao",
+       "stance": "bullish",
+       "text": "FC Famalicao @2.778: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Lillestrom",
+       "stance": "bullish",
+       "text": "Lillestrom @2.95: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Tulane Green Wave",
+       "stance": "bullish",
+       "text": "Tulane Green Wave @2.14: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Kashima Antlers",
+       "stance": "bullish",
+       "text": "Kashima Antlers @2.632: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Notts County",
+       "stance": "bullish",
+       "text": "Notts County @2.95: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Minnesota Golden Gophers",
+       "stance": "bullish",
+       "text": "Minnesota Golden Gophers @2.42: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Middle Tennessee Blue Raiders",
+       "stance": "bullish",
+       "text": "Middle Tennessee Blue Raiders @2.62: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Pittsburgh Panthers",
+       "stance": "bullish",
+       "text": "Pittsburgh Panthers @2.5: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Tamworth",
+       "stance": "bullish",
+       "text": "Tamworth @2.6: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Exeter City",
+       "stance": "bullish",
+       "text": "Exeter City @2.9: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Villarreal",
+       "stance": "bullish",
+       "text": "Villarreal @2.439: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      },
+      {
+       "candidate": "Iowa Hawkeyes",
+       "stance": "bullish",
+       "text": "Iowa Hawkeyes @2.75: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)",
+       "source": "x search (no result)"
+      }
+     ]
+    },
+    "sentiment": {
+     "items": [
+      {
+       "candidate": "Florida Atlantic Owls",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Central Michigan Chippew",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Penn State Nittany Lions",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Miami (OH) RedHawks",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Baylor Bears",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Northwestern Wildcats",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Louisiana Ragin' Cajuns",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Indianapolis Colts",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Denver Broncos",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Tulsa Golden Hurricane",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "SMU Mustangs",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Wisconsin Badgers",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "FC Famalicao",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Lillestrom",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Tulane Green Wave",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Kashima Antlers",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Notts County",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Minnesota Golden Gophers",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Middle Tennessee Blue Ra",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Pittsburgh Panthers",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Tamworth",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Exeter City",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Villarreal",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      },
+      {
+       "candidate": "Iowa Hawkeyes",
+       "mood": 0.0,
+       "note": "from X NEWS check"
+      }
+     ],
+     "overall": 0.0
+    },
+    "skeptic": {
+     "reviews": [
+      {
+       "candidate": "Florida Atlantic Owls (UConn Huskies @ Florida Atlantic Owls)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Florida Atlantic Owls @2.26: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Central Michigan Chippewas (Marshall Thundering Herd @ Central Michi)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Central Michigan Chippewas @2.3: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Penn State Nittany Lions (Penn State Nittany Lions @ Kentucky Wild)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Penn State Nittany Lions @2.3: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Miami (OH) RedHawks (Delaware Fightin Blue Hens @ Miami (OH) )",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Miami (OH) RedHawks @2.2: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Baylor Bears (Baylor Bears @ Missouri Tigers)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Baylor Bears @2.43: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Northwestern Wildcats (Virginia Cavaliers @ Northwestern Wildca)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Northwestern Wildcats @1.885: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Louisiana Ragin' Cajuns (Louisiana Ragin' Cajuns @ Jacksonville S)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Louisiana Ragin' Cajuns @2.0: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Indianapolis Colts (Indianapolis Colts @ Tennessee Titans)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Indianapolis Colts @2.17: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Denver Broncos (Denver Broncos @ New York Jets)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Denver Broncos @1.658: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Tulsa Golden Hurricane (Kennesaw State Owls @ Tulsa Golden Hurri)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Tulsa Golden Hurricane @1.426: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "SMU Mustangs (SMU Mustangs @ UCLA Bruins)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "SMU Mustangs @2.72: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Wisconsin Badgers (Oklahoma Sooners @ Wisconsin Badgers)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Wisconsin Badgers @2.75: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "FC Famalicao (FC Famalicao @ Moreirense)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "FC Famalicao @2.778: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Lillestrom (Tromso @ Lillestrom)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Lillestrom @2.95: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Tulane Green Wave (Wyoming Cowboys @ Tulane Green Wave)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Tulane Green Wave @2.14: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Kashima Antlers (Machida Zelvia @ Kashima Antlers)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Kashima Antlers @2.632: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Notts County (Notts County @ Peterborough United)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Notts County @2.95: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Minnesota Golden Gophers (Minnesota Golden Gophers @ UCF Knights)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Minnesota Golden Gophers @2.42: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Middle Tennessee Blue Raiders (Appalachian State Mountaineers @ Middle )",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Middle Tennessee Blue Raiders @2.62: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Pittsburgh Panthers (James Madison Dukes @ Pittsburgh Panther)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Pittsburgh Panthers @2.5: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Tamworth (Hartlepool United @ Tamworth)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Tamworth @2.6: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Exeter City (Exeter City @ Northampton Town)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Exeter City @2.9: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Villarreal (Villarreal @ Osasuna)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Villarreal @2.439: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      },
+      {
+       "candidate": "Iowa Hawkeyes (Iowa Hawkeyes @ Tennessee Volunteers)",
+       "checks": {
+        "size": true,
+        "max_loss": true,
+        "correlation": true,
+        "exposure": true,
+        "risk_reward": true
+       },
+       "verdict": "SKIP",
+       "objection": "Iowa Hawkeyes @2.75: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+      }
+     ],
+     "blocked_count": 0
+    },
+    "chief": {
+     "decisions": [
+      {
+       "candidate": "Florida Atlantic Owls (UConn Huskies @ Florida Atlantic Owl)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Central Michigan Chippewas (Marshall Thundering Herd @ Central M)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Penn State Nittany Lions (Penn State Nittany Lions @ Kentucky )",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Miami (OH) RedHawks (Delaware Fightin Blue Hens @ Miami ()",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Baylor Bears (Baylor Bears @ Missouri Tigers)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Northwestern Wildcats (Virginia Cavaliers @ Northwestern Wi)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Louisiana Ragin' Cajuns (Louisiana Ragin' Cajuns @ Jacksonvil)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Indianapolis Colts (Indianapolis Colts @ Tennessee Titan)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Denver Broncos (Denver Broncos @ New York Jets)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Tulsa Golden Hurricane (Kennesaw State Owls @ Tulsa Golden H)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "SMU Mustangs (SMU Mustangs @ UCLA Bruins)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Wisconsin Badgers (Oklahoma Sooners @ Wisconsin Badgers)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "FC Famalicao (FC Famalicao @ Moreirense)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Lillestrom (Tromso @ Lillestrom)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Tulane Green Wave (Wyoming Cowboys @ Tulane Green Wave)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Kashima Antlers (Machida Zelvia @ Kashima Antlers)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Notts County (Notts County @ Peterborough United)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Minnesota Golden Gophers (Minnesota Golden Gophers @ UCF Knigh)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Middle Tennessee Blue Raiders (Appalachian State Mountaineers @ Mid)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Pittsburgh Panthers (James Madison Dukes @ Pittsburgh Pan)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Tamworth (Hartlepool United @ Tamworth)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Exeter City (Exeter City @ Northampton Town)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Villarreal (Villarreal @ Osasuna)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      },
+      {
+       "candidate": "Iowa Hawkeyes (Iowa Hawkeyes @ Tennessee Volunteers)",
+       "action": "SKIP (drawdown full stop: bank ≤ -20%)",
+       "size_usd": 0
+      }
+     ],
+     "desk_pl_today": -2.21
+    },
+    "agents": [
+     {
+      "id": "ATLAS",
+      "name": "ATLAS",
+      "role_ka": "სკაუტი — ყველა ბაზრის სკანი",
+      "group": "HQ",
+      "proposals": 24,
+      "approved": 0,
+      "blocked": 0,
+      "note": "სკანი 48625 ოფცია; with_model 567; PASS 22+PM 6 → caps 24 (dup_open 0, prior_veto 1); NEWS/TITAN-ის შემდეგ 0"
+     },
+     {
+      "id": "VEGA",
+      "name": "VEGA",
+      "role_ka": "ჩარტები — ტრენდი/შესვლა/სტოპი",
+      "group": "HQ",
+      "proposals": 8,
+      "approved": 0,
+      "blocked": 0,
+      "note": "CG/Yahoo real history; BTC 47910 vs MA20 53005 & SMA50 64361 (BTC < MA20 → gate closed); ETH/SOL checked vs SMA50; stops hit none, TP none"
+     },
+     {
+      "id": "ORION",
+      "name": "ORION",
+      "role_ka": "სიახლეები — წყაროთი",
+      "group": "HQ",
+      "proposals": 24,
+      "approved": 0,
+      "blocked": 0,
+      "note": "X search_news (2 calls, context only)"
+     },
+     {
+      "id": "LUNA",
+      "name": "LUNA",
+      "role_ka": "სენტიმენტი — X",
+      "group": "HQ",
+      "proposals": 24,
+      "approved": 0,
+      "blocked": 0,
+      "note": "overall 0.0"
+     },
+     {
+      "id": "TITAN",
+      "name": "TITAN",
+      "role_ka": "სკეპტიკოსი — ვეტოს უფლებით",
+      "group": "HQ",
+      "proposals": 24,
+      "approved": 0,
+      "blocked": 0,
+      "note": "ფსონები: სკანის 24 PASS → 0 ვეტო (არა), 0 შემცირება (არა); კრიპტო/ტოკენები: BTC < MA20 და SMA50 → კარიბჭე დახურულია"
+     },
+     {
+      "id": "NOVA",
+      "name": "NOVA",
+      "role_ka": "მთავარი — საბოლოო განაწილება",
+      "group": "HQ",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "0 ფსონი (none); ბიუჯეტი ქეპებში $0.00 (ღია ≤35%, ქეში ≥10%)"
+     },
+     {
+      "id": "NEWS",
+      "name": "SHERLOCK",
+      "role_ka": "სიახლეები/X ყოველ კანდიდატზე",
+      "group": "specialist",
+      "proposals": 24,
+      "approved": 0,
+      "blocked": 0,
+      "note": "24 PASS კანდიდატი → 2 x-call (search_news, კონტექსტი): 0 ბლოკი, 0 შემცირება, 0 clear, 24 არ შემოწმდა (სრული გაჩერება — ფსონი შეუძლებელია, X-ბიუჯეტი არ დაიხარჯა)"
+     },
+     {
+      "id": "POSTMORTEM",
+      "name": "DOC",
+      "role_ka": "წაგებების ღრმა ანალიზი → გაკვეთილები",
+      "group": "specialist",
+      "proposals": 2,
+      "approved": 0,
+      "blocked": 0,
+      "note": "2 post-mortem: B764 price+variance, B779 variance; 2 bets settled since MID 1212, both lost: B764 Cagliari 0-0 Venezia (−$1.15, CLV −15.43% → price+variance; known negative-CLV Football favourite/home pattern) and B779 Lecce 0-1 Sassuolo (−$1.06, CLV +4.41% → variance, price beat the close). No rule break → no new lesson. B077 Le Pen 2027 open (Yes 0.4315), B294 standing skip."
+     },
+     {
+      "id": "LEDGER",
+      "name": "PENNY",
+      "role_ka": "CLV აღრიცხვა სპორტების მიხედვით",
+      "group": "specialist",
+      "proposals": 2,
+      "approved": 0,
+      "blocked": 0,
+      "note": "DK close backfill 2/2; Football n=176 mean -5.34%; Polymarket n=294 mean -2.34%; halved=['Football', 'NCAAB', 'Polymarket']"
+     },
+     {
+      "id": "TIMING",
+      "name": "CHRONO",
+      "role_ka": "ადრე vs გვიან CLV",
+      "group": "specialist",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "refresh.py → timing.py"
+     },
+     {
+      "id": "SIMULATION",
+      "name": "TESLA",
+      "role_ka": "წესების სიმულაცია",
+      "group": "specialist",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "TB1 tag only: tagged 49, pass 4"
+     },
+     {
+      "id": "FOOTBALL",
+      "name": "PELE",
+      "role_ka": "ფეხბურთი — ლიგები და ევროთასები",
+      "group": "desk",
+      "proposals": 4,
+      "approved": 0,
+      "blocked": 0,
+      "note": "დასახლდა (Football/Polymarket): B764 Cagliari -1.15, B779 Lecce -1.06; B294 გადადებული (ღია, standing skip); ჰალვინგი გამორთულია (მფლობელი 28 ოქტ.)"
+     },
+     {
+      "id": "BASKETBALL",
+      "name": "JORDAN",
+      "role_ka": "კალათბურთი — NBA / Euroleague",
+      "group": "desk",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "დასახლდა: არა; post-unhalve NBA 8W/22L -28.25 (წაგებაშია → მფლობელს ეცნობება); NBA real bets = 0 (V2-3); NBA shadow: 21 logged, 18 settled, P/L +24.22$ (not staked)"
+     },
+     {
+      "id": "USSPORTS",
+      "name": "BRADY",
+      "role_ka": "ამერიკული სპორტი — NFL/NCAAF/NCAAB/MLB/NHL",
+      "group": "desk",
+      "proposals": 17,
+      "approved": 0,
+      "blocked": 0,
+      "note": "დასახლდა: არა"
+     },
+     {
+      "id": "TENNIS",
+      "name": "ACE",
+      "role_ka": "ჩოგბურთი — ATP/WTA",
+      "group": "desk",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "—"
+     },
+     {
+      "id": "MMA",
+      "name": "KHABIB",
+      "role_ka": "შერეული ორთაბრძოლები — UFC",
+      "group": "desk",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "დასახლდა: "
+     },
+     {
+      "id": "ESPORTS",
+      "name": "PIXEL",
+      "role_ka": "კიბერსპორტი — CS2/LoL/Dota",
+      "group": "desk",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "—"
+     },
+     {
+      "id": "CRYPTO",
+      "name": "SATOSHI",
+      "role_ka": "დიდი კრიპტო — BTC/ETH/SOL, SMA50 ფილტრი",
+      "group": "desk",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "BTC 47910 < MA20 53005 (-9.6%), < SMA50 64361 → no buy, hold 0 lots; ETH 1482 (MA20 1550, SMA50 1857), SOL 57.54 (SMA50 76.97) → no alts (BTC gate closed)"
+     },
+     {
+      "id": "NEWTOKENS",
+      "name": "SCOUT",
+      "role_ka": "ახალი ტოკენები — უსაფრთხოება",
+      "group": "desk",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "701 scanned, 28 passed safety (daily rule: BTC gate closed, first token scan today); buying needs BTC>MA20 → gate closed (and FULL STOP: no buys) → 0 bought (no X check needed)"
+     },
+     {
+      "id": "EQUITIES",
+      "name": "BUFFETT",
+      "role_ka": "აშშ აქციები და ETF-ები",
+      "group": "desk",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "აშშ ბაზარი დახურულია (კვირა; Yahoo-ს ბოლო რეალური დახურვა 11 დეკ.: SPY 705.29, AAPL 338.65, KO 94.18, V 429.4); 3 პოზიცია Yahoo-ს ფასით; stop არა, TP არა; ტესტირებული შესვლის წესი არ არის → 0 ახალი ყიდვა"
+     },
+     {
+      "id": "POLYMARKET",
+      "name": "ORACLE",
+      "role_ka": "პროგნოზების ბაზარი",
+      "group": "desk",
+      "proposals": 3,
+      "approved": 0,
+      "blocked": 0,
+      "note": "L007: unmapped 161, no strict 146, matched 165; PM PASS 6; TB1 pass 4; MISMATCH none; halving OFF (owner 2026-10-28)"
+     },
+     {
+      "id": "MACRO",
+      "name": "KEYNES",
+      "role_ka": "CPI/Fed/განაკვეთების კალენდარი",
+      "group": "desk",
+      "proposals": 0,
+      "approved": 0,
+      "blocked": 0,
+      "note": "კვირა 13 დეკემბერი (MID) — აშშ ბირჟები დახურულია (ბოლო დახურვა პარასკევს, 11 დეკ.); მაკრო: BTC ~$47.9K, კვირამ ~+10%-ით დაიხურა და 9 ზედიზედ წითელი კვირის სერია შეწყვიტა; აშშ სპოტ BTC ETF-ები 7–11 დეკ. +$571M (პირველი პლიუსი 7 კვირაში); Fear & Greed <10 ზედიზედ 10 დღე (რეკორდი); წინააღმდეგობა $49–51K; კვირის ბოლოს მაკრო მოვლენა არ არის; სრული გაჩერება → ახალი ფსონი/ყიდვა არა → 0"
+     }
+    ]
+   },
+   "news_check": [
+    {
+     "candidate": "310344",
+     "event": "UConn Huskies @ Florida Atlantic Owls",
+     "sel": "Florida Atlantic Owls",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Florida Atlantic Owls @2.26: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "310352",
+     "event": "Marshall Thundering Herd @ Central Michigan Chippewas",
+     "sel": "Central Michigan Chippewas",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Central Michigan Chippewas @2.3: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "310338",
+     "event": "Penn State Nittany Lions @ Kentucky Wildcats",
+     "sel": "Penn State Nittany Lions",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Penn State Nittany Lions @2.3: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "310196",
+     "event": "Delaware Fightin Blue Hens @ Miami (OH) RedHawks",
+     "sel": "Miami (OH) RedHawks",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Miami (OH) RedHawks @2.2: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "310358",
+     "event": "Baylor Bears @ Missouri Tigers",
+     "sel": "Baylor Bears",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Baylor Bears @2.43: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "310335",
+     "event": "Virginia Cavaliers @ Northwestern Wildcats",
+     "sel": "Northwestern Wildcats",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Northwestern Wildcats @1.885: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "310332",
+     "event": "Louisiana Ragin' Cajuns @ Jacksonville State Gamecocks",
+     "sel": "Louisiana Ragin' Cajuns",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Louisiana Ragin' Cajuns @2.0: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "espn401873131",
+     "event": "Indianapolis Colts @ Tennessee Titans",
+     "sel": "Indianapolis Colts",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Indianapolis Colts @2.17: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "291023",
+     "event": "Denver Broncos @ New York Jets",
+     "sel": "Denver Broncos",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Denver Broncos @1.658: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "310341",
+     "event": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+     "sel": "Tulsa Golden Hurricane",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Tulsa Golden Hurricane @1.426: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "310356",
+     "event": "SMU Mustangs @ UCLA Bruins",
+     "sel": "SMU Mustangs",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "SMU Mustangs @2.72: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "310329",
+     "event": "Oklahoma Sooners @ Wisconsin Badgers",
+     "sel": "Wisconsin Badgers",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Wisconsin Badgers @2.75: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "pm:por-mor-fam-2026-12-13-fam",
+     "event": "FC Famalicao @ Moreirense",
+     "sel": "FC Famalicao",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "FC Famalicao @2.778: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "espn401843514",
+     "event": "Tromso @ Lillestrom",
+     "sel": "Lillestrom",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Lillestrom @2.95: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "310350",
+     "event": "Wyoming Cowboys @ Tulane Green Wave",
+     "sel": "Tulane Green Wave",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Tulane Green Wave @2.14: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "pm:jap-kas-zel-2026-12-16-kas",
+     "event": "Machida Zelvia @ Kashima Antlers",
+     "sel": "Kashima Antlers",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Kashima Antlers @2.632: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "espn401880818",
+     "event": "Notts County @ Peterborough United",
+     "sel": "Notts County",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Notts County @2.95: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "310353",
+     "event": "Minnesota Golden Gophers @ UCF Knights",
+     "sel": "Minnesota Golden Gophers",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Minnesota Golden Gophers @2.42: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "310345",
+     "event": "Appalachian State Mountaineers @ Middle Tennessee Blue Raiders",
+     "sel": "Middle Tennessee Blue Raiders",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Middle Tennessee Blue Raiders @2.62: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "310351",
+     "event": "James Madison Dukes @ Pittsburgh Panthers",
+     "sel": "Pittsburgh Panthers",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Pittsburgh Panthers @2.5: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "espn401889139",
+     "event": "Hartlepool United @ Tamworth",
+     "sel": "Tamworth",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Tamworth @2.6: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "espn401881210",
+     "event": "Exeter City @ Northampton Town",
+     "sel": "Exeter City",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Exeter City @2.9: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "pm:lal-osa-vil-2026-12-19-vil",
+     "event": "Villarreal @ Osasuna",
+     "sel": "Villarreal",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Villarreal @2.439: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    },
+    {
+     "candidate": "310324",
+     "event": "Iowa Hawkeyes @ Tennessee Volunteers",
+     "sel": "Iowa Hawkeyes",
+     "queries": [],
+     "tool_calls": 0,
+     "findings": [],
+     "verdict": "n/a",
+     "titan": "NOT REVIEWED (FULL STOP: bank ≤ −20%)",
+     "note": "Iowa Hawkeyes @2.75: not reviewed (FULL STOP: bank ≤ $400 / −20% → no new bets)"
+    }
+   ],
+   "token_scan": {
+    "stats": {
+     "src_dexscreener_tokens": 52,
+     "gt_pages_ok": 40,
+     "src_gt_pools": 800,
+     "gt_pages_failed": 0,
+     "gt_429_events": 0,
+     "gt_fetch_seconds": 86,
+     "tokens_fetch_failed": 0,
+     "tokens_fetch_failed_detail": [],
+     "tokens_unique": 701,
+     "tokens_pairs_fetch_failed": 0,
+     "tokens_with_pairs": 698,
+     "chain_solana": 206,
+     "chain_robinhood": 4,
+     "chain_ethereum": 154,
+     "chain_bsc": 180,
+     "chain_base": 154,
+     "gate_liquidity": 373,
+     "gate_pass": 116,
+     "gate_low_activity": 37,
+     "gate_thin_liq_fdv": 73,
+     "gate_too_new": 96,
+     "gate_pump": 3,
+     "safety_unverified": 60,
+     "safety_pass": 28,
+     "safety_fail": 28
+    },
+    "passed_n": 28,
+    "shortlist": [],
+    "bought": [],
+    "why_none": "BTC < MA20 → token buying gate closed (PLAYBOOK/addendum)"
+   },
+   "analysis": "Settled 2 final(s): B764 lost -1.15, B779 lost -1.06 (P/L -2.21). Not final → left open for the hourly refresh: none. LEDGER: DK closes 2/2; Football n=176 mean CLV -5.34%; Polymarket n=294 mean -2.34% (halving OFF by owner order 2026-10-28; tracked only). DOC: 2 post-mortems. Scan 48625 options → with_model 567 → PASS 22+PM 6 → 24 after dedup/caps (prior_veto 1); SHERLOCK/TITAN: 0 blocked, 0 shrunk → 0 bets. NO BUY: BTC 47910 < MA20 53005 (below SMA50 64361) → trend gate closed; hold existing crypto lots (stops not hit); crypto $0.00; tokens: BTC gate closed → 0 bought; stocks: US market closed (Sunday; Yahoo last real close Fri Dec 11), SL none / TP none; no tested equity entry; no tested entry rule → 0 new buys. Drawdown stop: bank $390.86 → budget 0, no new bets/buys this cycle.",
+   "plan": "MID 2026-12-13 (დღის ერთადერთი ციკლი, კვირა ~18:50): Strategy v2 ჩართულია (კოეფ. ≤2.99, მოდელის EV ≤12%, NBA მხოლოდ ჩრდილში, NEWS shrink → block). ბანკი $390.86 ≤ $400 → სრული გაჩერება: ახალი ფსონი/ყიდვა არა (SL/TP გასვლები დაშვებულია); სრული გაჩერება რჩება, სანამ ბანკი $400-ს ზემოთ არ ავა ღია ფსონების დასახლებით. დასახლება მხოლოდ რეალური საბოლოო შედეგით; B294 გადადებული (ღია, standing skip); BTC gate დახურული (BTC < MA20/SMA50); AAPL/KO/V-ს სტოპი/TP მოქმედებს, დღეს არცერთი არ შეხებია (MSFT 21.11 და UNH 18.11 სტოპით გავიდა); ახალი ტოკენების სკანი დღეში ერთხელ; Football/Polymarket/NBA ცალკე იზომება.",
+   "strategy_v2": {
+    "enabled": true,
+    "lm_use_v2_filter": false,
+    "rules": "odds<=2.99, EV<=12%, NBA shadow-only, NEWS shrink->block",
+    "news_shrink_blocked": [],
+    "scan_v2_rejects": {
+     "gate_V2_ev>12": 3,
+     "gate_V2_odds>2.99": 4,
+     "gate_V2_nba_shadow": 2,
+     "pm_gate_V2_odds>2.99": 5,
+     "pm_gate_V2_ev>12": 1
+    },
+    "nba_shadow_logged": 2,
+    "nba_shadow_clean": 2
+   },
+   "drawdown_brake": {
+    "deposits": 500.0,
+    "threshold": 450.0,
+    "stop_threshold": 400.0,
+    "bank": 390.86,
+    "vs_deposits_pct": -21.83,
+    "mode": "stop",
+    "triggered": true,
+    "learning_mode": false,
+    "learning_mode_enabled": true,
+    "effect": "FULL STOP (<= -20% vs deposits): budget=0, no new bets/buys; SL/TP exits still allowed",
+    "placed_learning_bets": 0,
+    "skipped_by_brake": [
+     "310344",
+     "310352",
+     "310338",
+     "310196",
+     "310358",
+     "310335",
+     "310332",
+     "espn401873131",
+     "291023",
+     "310341",
+     "310356",
+     "310329",
+     "pm:por-mor-fam-2026-12-13-fam",
+     "espn401843514",
+     "310350",
+     "pm:jap-kas-zel-2026-12-16-kas",
+     "espn401880818",
+     "310353",
+     "310345",
+     "310351",
+     "espn401889139",
+     "espn401881210",
+     "pm:lal-osa-vil-2026-12-19-vil",
+     "310324"
+    ]
+   },
+   "settle_note": "ESPN/gamma finals: 2 settled 0W/2L -2.21 — B764 Cagliari lost (Cagliari 0, Venezia 0); B779 Lecce lost (Lecce 0, Sassuolo 1). Left open (not final / B294 postponed): none.",
+   "closed_at": "2026-12-13 18:52 (Tbilisi)"
   }
  ],
  "calibration": {
@@ -207554,7 +209495,7 @@
   }
  ],
  "last_prices": {
-  "BTC": 48116,
+  "BTC": 47910,
   "NEAR": 5.11,
   "AVAX": 10.17,
   "SPY": 705.29,
@@ -207612,8 +209553,8 @@
   "AAVE": 155.68,
   "MNT": 0.527943,
   "XLF": 57.41,
-  "BTC_MA20": 53695.29,
-  "BTC_MA50": 65029.32,
+  "BTC_MA20": 53004.79,
+  "BTC_MA50": 64361.46,
   "_meta": {
    "BTC_MA20": 83841.32,
    "BTC_MA50": 81178.76,
@@ -207632,20 +209573,20 @@
  },
  "plan": "PM გეგმა (2026-10-16 00:07 (Tbilisi)): ღია ფსონები 73; ქეში $231.17. ევროპის 23:00 მატჩები (B037, B061, B081, B111) — სეტლი შემდეგ refresh-ზე რეალური FT-ით. ღია ფსონების 35% ქეპი თითქმის სავსეა → ახალი ფსონები მხოლოდ სეტლის შემდეგ. ტოკენები/ალტები მხოლოდ BTC>MA20. Fed/CPI რისკი — B066 მონიტორინგი.",
  "overall_report": {
-  "time": "2026-12-12 19:43 (Tbilisi)",
-  "total_value": 393.07,
+  "time": "2026-12-13 18:52 (Tbilisi)",
+  "total_value": 390.86,
   "deposits_usd": 500,
-  "vs_deposits_usd": -106.93,
-  "vs_deposits_pct": -21.39,
-  "btc_bench": 291.99,
-  "vs_btc_usd": 101.08,
+  "vs_deposits_usd": -109.14,
+  "vs_deposits_pct": -21.83,
+  "btc_bench": 290.74,
+  "vs_btc_usd": 100.12,
   "bets": {
-   "n": 780,
+   "n": 782,
    "wins": 291,
-   "losses": 489,
-   "open": 4,
-   "pl_usd": -100.25,
-   "roi_pct": -6.7
+   "losses": 491,
+   "open": 2,
+   "pl_usd": -102.46,
+   "roi_pct": -6.8
   },
   "by_sport": {
    "NHL": {
@@ -207670,11 +209611,11 @@
     "roi_pct": -100.0
    },
    "Football": {
-    "n": 204,
+    "n": 206,
     "wins": 70,
-    "losses": 134,
-    "pl_usd": 8.55,
-    "roi_pct": 2.7
+    "losses": 136,
+    "pl_usd": 6.34,
+    "roi_pct": 2.0
    },
    "NCAAF": {
     "n": 86,
@@ -207741,15 +209682,15 @@
    "total_pl_usd": -1.36
   },
   "cash_usd": 356.9672,
-  "scanned": 55140,
-  "open_bets_usd": 5.21,
+  "scanned": 48625,
+  "open_bets_usd": 3.0,
   "desk_stats": {
    "FOOTBALL": {
-    "n": 204,
+    "n": 206,
     "wins": 70,
-    "losses": 134,
-    "pl_usd": 8.55,
-    "roi_pct": 2.7
+    "losses": 136,
+    "pl_usd": 6.34,
+    "roi_pct": 2.0
    },
    "BASKETBALL": {
     "n": 55,
@@ -207830,7 +209771,7 @@
    "nba_shadow_pl": 24.22
   }
  },
- "last_refresh": "2026-12-12 19:43 (Tbilisi)",
+ "last_refresh": "2026-12-13 18:52 (Tbilisi)",
  "deposits": [
   {
    "date": "2026-10-14 22:30",
@@ -209083,7 +211024,7 @@
   ]
  },
  "timing": {
-  "updated": "2026-12-12 19:43 (Tbilisi)",
+  "updated": "2026-12-13 18:52 (Tbilisi)",
   "note": "early=taken price beat close (CLV>0). lean needs n>=10. Missing open/close = not recorded, never estimated.",
   "by_sport": {
    "NHL": {
@@ -209114,12 +211055,12 @@
     "lean": null
    },
    "Football": {
-    "n": 174,
-    "early_better": 80,
-    "late_better": 77,
+    "n": 176,
+    "early_better": 81,
+    "late_better": 78,
     "equal": 17,
-    "avg_clv_pct": 0.27,
-    "no_close": 33,
+    "avg_clv_pct": 0.29,
+    "no_close": 31,
     "lean": "early"
    },
    "NCAAF": {
@@ -218470,6 +220411,30 @@
     "better": null
    },
    {
+    "id": "B764",
+    "sport": "Football",
+    "event": "Venezia @ Cagliari",
+    "open": null,
+    "taken": 2.6,
+    "taken_time": "2026-12-01 18:47 (Tbilisi)",
+    "close": 2.85,
+    "close_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874820",
+    "clv_pct": -8.77,
+    "better": "late"
+   },
+   {
+    "id": "B779",
+    "sport": "Football",
+    "event": "Sassuolo @ Lecce",
+    "open": null,
+    "taken": 2.95,
+    "taken_time": "2026-12-03 18:45 (Tbilisi)",
+    "close": 2.6,
+    "close_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874982",
+    "clv_pct": 13.46,
+    "better": "early"
+   },
+   {
     "id": "B077",
     "sport": "Polymarket",
     "event": "Will Marine Le Pen win the 2027 French presidential election?",
@@ -218490,28 +220455,6 @@
     "close": null,
     "close_source": null,
     "better": null
-   },
-   {
-    "id": "B764",
-    "sport": "Football",
-    "event": "Venezia @ Cagliari",
-    "open": null,
-    "taken": 2.6,
-    "taken_time": "2026-12-01 18:47 (Tbilisi)",
-    "close": null,
-    "close_source": null,
-    "better": null
-   },
-   {
-    "id": "B779",
-    "sport": "Football",
-    "event": "Sassuolo @ Lecce",
-    "open": null,
-    "taken": 2.95,
-    "taken_time": "2026-12-03 18:45 (Tbilisi)",
-    "close": null,
-    "close_source": null,
-    "better": null
    }
   ]
  },
@@ -218522,7 +220465,7 @@
  ],
  "ledger_clv_by_sport": {
   "Football": {
-   "n": 174,
+   "n": 176,
    "mean_clv_pct": -5.34
   },
   "Polymarket": {
@@ -218555,8 +220498,8 @@
   }
  },
  "v2_shadow_summary": {
-  "updated": "2026-12-12 18:38 (Tbilisi)",
-  "n_logged": 18,
+  "updated": "2026-12-13 18:42 (Tbilisi)",
+  "n_logged": 21,
   "n_settled": 18,
   "wins": 10,
   "shadow_pl_usd": 24.22,
